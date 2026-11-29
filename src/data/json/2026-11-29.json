@@ -426,6 +426,27 @@
             "description": "uzivo"
           },
           {
+            "content": "Najava 3. kola",
+            "time": "12:30",
+            "category": "ITALIJANSKI KUP",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 12. kola",
+            "time": "18:00",
+            "category": "FRANCUSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 14. kola",
+            "time": "18:30",
+            "category": "ŠPANSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
             "content": "Real Sociedad - Real Madrid",
             "time": "19:00",
             "category": "ŠPANSKA LIGA",
@@ -465,6 +486,13 @@
             "description": "uzivo"
           },
           {
+            "content": "NBA Action",
+            "time": "03:30",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
             "content": "Frankfurt - Borussia Dortmund",
             "time": "04:00",
             "category": "NEMAČKI KUP",
@@ -479,9 +507,9 @@
             "description": "snimak"
           },
           {
-            "content": "Como – Cremonese",
+            "content": "Barcelona - Atletico Madrid",
             "time": "08:00",
-            "category": "ITALIJANSKI KUP",
+            "category": "ŠPANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -494,20 +522,27 @@
           },
           {
             "content": "Brentford - Arsenal",
-            "time": "13:30",
+            "time": "13:00",
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
-            "content": "Arsenal - Manchester City",
+            "content": "NETBUSTERS ep. 12",
+            "time": "15:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Liverpool - Sunderland",
             "time": "15:30",
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
-            "content": "Emisija: Na Klupi",
+            "content": "Na Klupi: Andreas Obst",
             "time": "17:30",
             "category": "",
             "sport": "Košarka",
@@ -544,6 +579,13 @@
             "category": "NFL",
             "sport": "Američki fudbal",
             "description": "uzivo"
+          },
+          {
+            "content": "NFL Game Day ep. 13",
+            "time": "05:30",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
           },
           {
             "content": "Tottenham - Fulham",
@@ -1130,6 +1172,13 @@
             "description": "uzivo"
           },
           {
+            "content": "Best of November",
+            "time": "20:00",
+            "category": "NEMAČKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
             "content": "Ligue 1 Show ep. 13",
             "time": "20:30",
             "category": "FRANCUSKA LIGA",
@@ -1142,11 +1191,25 @@
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
             "description": "uzivo"
+          },
+          {
+            "content": "San Francisco 49ers - Seattle Seahawks",
+            "time": "23:30",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
           }
         ]
       },
       "2026-12-03": {
         "emisije": [
+          {
+            "content": "Buffalo Bills - Kansas City Chiefs",
+            "time": "02:00",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
+          },
           {
             "content": "Veszprem - Melsungen",
             "time": "04:30",
@@ -1156,7 +1219,7 @@
           },
           {
             "content": "Hong Kong, polufinala i finale",
-            "time": "06:00",
+            "time": "06:30",
             "category": "FIBA 3x3 World Tour",
             "sport": "Basket 3x3",
             "description": "snimak"
@@ -1197,6 +1260,20 @@
             "description": "snimak"
           },
           {
+            "content": "Pregled 6. kola",
+            "time": "16:00",
+            "category": "EHF LIGA EVROPE",
+            "sport": "Rukomet",
+            "description": "snimak"
+          },
+          {
+            "content": "Dresdner - Conegliano",
+            "time": "16:30",
+            "category": "LIGA ŠAMPIONA Ž",
+            "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
             "content": "Efes - Valencia",
             "time": "18:30",
             "category": "EVROLIGA",
@@ -1221,6 +1298,13 @@
       },
       "2026-12-04": {
         "emisije": [
+          {
+            "content": "Na Klupi: Andreas Obst",
+            "time": "01:00",
+            "category": "",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
           {
             "content": "Miami - Washington",
             "time": "01:30",
@@ -1285,9 +1369,9 @@
             "description": "uzivo"
           },
           {
-            "content": "Najava 2. kola",
+            "content": "Najava 15. kola",
             "time": "17:30",
-            "category": "FA CUP",
+            "category": "ŠPANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -1609,11 +1693,18 @@
             "description": "uzivo"
           },
           {
-            "content": "Crvena zvezda - Partizan",
-            "time": "21:00",
-            "category": "PRVA LIGA",
-            "sport": "Futsal",
+            "content": "Benfica - Famalicao",
+            "time": "21:15",
+            "category": "PORTUGALSKA LIGA",
+            "sport": "Fudbal",
             "description": "uzivo"
+          },
+          {
+            "content": "Porto - Sporting",
+            "time": "23:15",
+            "category": "PORTUGALSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
           }
         ]
       },
@@ -1621,7 +1712,7 @@
         "emisije": [
           {
             "content": "Cagliari - Milan",
-            "time": "01:00",
+            "time": "01:05",
             "category": "ITALIJANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
@@ -1820,6 +1911,13 @@
             "description": "uzivo"
           },
           {
+            "content": "NETBUSTERS ep. 12",
+            "time": "20:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
             "content": "Manchester City - Leeds",
             "time": "20:30",
             "category": "ENGLESKA LIGA",
@@ -1827,15 +1925,8 @@
             "description": "uzivo"
           },
           {
-            "content": "Best of November",
-            "time": "22:30",
-            "category": "NEMAČKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
             "content": "Bayer Leverkusen - Leipzig",
-            "time": "23:00",
+            "time": "22:30",
             "category": "NEMAČKI KUP",
             "sport": "Fudbal",
             "description": "snimak"
@@ -1845,6 +1936,13 @@
       "2026-12-03": {
         "emisije": [
           {
+            "content": "Pregled 11. kola",
+            "time": "00:30",
+            "category": "NEMAČKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
             "content": "38. Kolo - TBC",
             "time": "01:30",
             "category": "Brazilska Liga",
@@ -1852,9 +1950,23 @@
             "description": "uzivo"
           },
           {
-            "content": "Manchester City - Leeds",
+            "content": "Pregled 37. kola",
             "time": "03:30",
+            "category": "BRAZILSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Manchester City - Leeds",
+            "time": "04:00",
             "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Best of November",
+            "time": "06:00",
+            "category": "NEMAČKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -1873,16 +1985,16 @@
             "description": "snimak"
           },
           {
-            "content": "Inter – Genoa",
-            "time": "11:00",
-            "category": "ITALIJANSKI KUP",
+            "content": "Full Impact ep. 13",
+            "time": "10:30",
+            "category": "ITALIJANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
-            "content": "Bayern - Hertha",
-            "time": "13:00",
-            "category": "NEMAČKI KUP",
+            "content": "Inter – Genoa",
+            "time": "11:00",
+            "category": "ITALIJANSKI KUP",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -1920,15 +2032,43 @@
             "category": "NFL",
             "sport": "Američki fudbal",
             "description": "uzivo"
+          },
+          {
+            "content": "Brentford - Arsenal",
+            "time": "23:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
           }
         ]
       },
       "2026-12-04": {
         "emisije": [
           {
+            "content": "Manchester City - Leeds",
+            "time": "01:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
             "content": "Tottenham - Fulham",
             "time": "03:00",
             "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 12. kola",
+            "time": "05:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Ligue 1 Show ep. 13",
+            "time": "06:00",
+            "category": "FRANCUSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -1940,9 +2080,23 @@
             "description": "snimak"
           },
           {
-            "content": "Najava 15. kola",
+            "content": "Atletico Paso - Sevilla",
+            "time": "12:30",
+            "category": "ŠPANSKI KUP",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Tottenham - Fulham",
+            "time": "14:30",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Najava 2. kola",
             "time": "16:30",
-            "category": "ŠPANSKA LIGA",
+            "category": "FA CUP",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -2204,14 +2358,14 @@
             "description": "uzivo"
           },
           {
-            "content": "Srbija - Italija",
+            "content": "Porto - Sporting",
             "time": "21:30",
-            "category": "Svetsko prvenstvo - Kvalifikacije",
-            "sport": "Košarka",
-            "description": "snimak"
+            "category": "PORTUGALSKA LIGA",
+            "sport": "Fudbal",
+            "description": "uzivo"
           },
           {
-            "content": "BiH - Litvanija",
+            "content": "Srbija - Italija",
             "time": "23:30",
             "category": "Svetsko prvenstvo - Kvalifikacije",
             "sport": "Košarka",
@@ -2497,7 +2651,7 @@
           },
           {
             "content": "Houston - LA Lakers",
-            "time": "23:30",
+            "time": "22:30",
             "category": "NBA",
             "sport": "Košarka",
             "description": "snimak"
@@ -2507,10 +2661,24 @@
       "2026-12-03": {
         "emisije": [
           {
-            "content": "Mulhouse - Vakifbank",
-            "time": "01:30",
+            "content": "Dresdner - Conegliano",
+            "time": "00:30",
             "category": "LIGA ŠAMPIONA Ž",
             "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
+            "content": "Mulhouse - Vakifbank",
+            "time": "02:30",
+            "category": "LIGA ŠAMPIONA Ž",
+            "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled nedelje: Week 12",
+            "time": "04:30",
+            "category": "NFL",
+            "sport": "Američki fudbal",
             "description": "snimak"
           },
           {
@@ -2556,9 +2724,23 @@
             "description": "snimak"
           },
           {
-            "content": "Philadelphia - Denver",
-            "time": "16:30",
+            "content": "Cleveland - Indiana",
+            "time": "15:30",
             "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Philadelphia - Denver",
+            "time": "17:30",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Na Klupi: Andreas Obst",
+            "time": "19:30",
+            "category": "",
             "sport": "Košarka",
             "description": "snimak"
           },
@@ -2640,6 +2822,13 @@
             "content": "Efes - Valencia",
             "time": "12:00",
             "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Na Klupi: Andreas Obst",
+            "time": "14:00",
+            "category": "",
             "sport": "Košarka",
             "description": "snimak"
           },
@@ -2933,14 +3122,14 @@
             "description": "uzivo"
           },
           {
-            "content": "Arsenal - Manchester City",
+            "content": "Crvena zvezda - Partizan",
             "time": "21:00",
-            "category": "ENGLESKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
+            "category": "PRVA LIGA",
+            "sport": "Futsal",
+            "description": "uzivo"
           },
           {
-            "content": "Everton - Liverpool",
+            "content": "Arsenal - Manchester City",
             "time": "23:00",
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
@@ -3088,6 +3277,13 @@
             "description": "snimak"
           },
           {
+            "content": "Pregled 13. kola",
+            "time": "17:00",
+            "category": "TURSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
             "content": "AEK - Asteras",
             "time": "18:00",
             "category": "GRČKI KUP",
@@ -3100,43 +3296,36 @@
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
             "description": "uzivo"
-          },
-          {
-            "content": "Como – Cremonese",
-            "time": "23:30",
-            "category": "ITALIJANSKI KUP",
-            "sport": "Fudbal",
-            "description": "snimak"
           }
         ]
       },
       "2026-12-03": {
         "emisije": [
           {
-            "content": "Kaiserslautern - Freiburg",
-            "time": "01:30",
-            "category": "NEMAČKI KUP",
+            "content": "Best of November",
+            "time": "03:30",
+            "category": "NEMAČKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
-            "content": "Hull - Nottingham Forest",
+            "content": "Olympiacos - Panathinaikos",
             "time": "04:00",
-            "category": "ENGLESKA LIGA",
+            "category": "GRČKI KUP",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
-            "content": "Elche - Atletico Madrid",
+            "content": "Real Sociedad - Real Madrid",
             "time": "06:00",
             "category": "ŠPANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
-            "content": "Deportivo - Barcelona",
+            "content": "Como – Cremonese",
             "time": "08:00",
-            "category": "ŠPANSKA LIGA",
+            "category": "ITALIJANSKI KUP",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -3155,15 +3344,22 @@
             "description": "snimak"
           },
           {
-            "content": "Liverpool - Sunderland",
-            "time": "14:30",
-            "category": "ENGLESKA LIGA",
+            "content": "Olympiacos - Panathinaikos",
+            "time": "14:00",
+            "category": "GRČKI KUP",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Frankfurt - Borussia Dortmund",
+            "time": "16:00",
+            "category": "NEMAČKI KUP",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
             "content": "Pregled 3. kola",
-            "time": "17:30",
+            "time": "18:00",
             "category": "NEMAČKI KUP",
             "sport": "Fudbal",
             "description": "snimak"
@@ -3688,21 +3884,14 @@
         "emisije": [
           {
             "content": "Cobolli - Fery, QF4",
-            "time": "01:30",
+            "time": "03:00",
             "category": "WIMBLEDON",
             "sport": "Tenis",
             "description": "snimak"
           },
           {
             "content": "Fritz - Zverev, QF3",
-            "time": "04:00",
-            "category": "WIMBLEDON",
-            "sport": "Tenis",
-            "description": "snimak"
-          },
-          {
-            "content": "Sinner - Struff, QF2",
-            "time": "06:00",
+            "time": "05:30",
             "category": "WIMBLEDON",
             "sport": "Tenis",
             "description": "snimak"
@@ -4424,6 +4613,13 @@
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
             "description": "uzivo"
+          },
+          {
+            "content": "Klasici Premijer Lige: Newcastle United - Manchester United 1999/00",
+            "time": "23:30",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
           }
         ]
       },
@@ -4472,6 +4668,13 @@
             "description": "snimak"
           },
           {
+            "content": "Leeds - Coventry",
+            "time": "12:30",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
             "content": "Fulham - Bournemouth",
             "time": "14:30",
             "category": "ENGLESKA LIGA",
@@ -4507,7 +4710,7 @@
             "description": "uzivo"
           },
           {
-            "content": "Manchester City - Leeds",
+            "content": "Hull - Nottingham Forest",
             "time": "23:30",
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
@@ -7232,7 +7435,7 @@
             "description": "uzivo"
           },
           {
-            "content": "Emisija: Na Klupi",
+            "content": "Na Klupi: Andreas Obst",
             "time": "23:30",
             "category": "",
             "sport": "Košarka",
@@ -7320,7 +7523,7 @@
             "description": "uzivo"
           },
           {
-            "content": "Emisija: Na Klupi",
+            "content": "Na Klupi: Andreas Obst",
             "time": "21:30",
             "category": "",
             "sport": "Košarka",
@@ -7894,16 +8097,16 @@
             "description": "snimak"
           },
           {
-            "content": "Lube - Piacenza",
+            "content": "Dresdner - Conegliano",
             "time": "13:00",
-            "category": "ITALIJANSKA LIGA",
+            "category": "LIGA ŠAMPIONA Ž",
             "sport": "Odbojka",
             "description": "snimak"
           },
           {
-            "content": "Dresdner - Conegliano",
+            "content": "Lube - Piacenza",
             "time": "15:00",
-            "category": "LIGA ŠAMPIONA Ž",
+            "category": "ITALIJANSKA LIGA",
             "sport": "Odbojka",
             "description": "snimak"
           },
@@ -9907,13 +10110,6 @@
             "description": "snimak"
           },
           {
-            "content": "Metalac - Tamiš",
-            "time": "15:00",
-            "category": "KLS",
-            "sport": "Košarka",
-            "description": "snimak"
-          },
-          {
             "content": "Crvena zvezda - Partizan",
             "time": "21:00",
             "category": "PRVA LIGA",
@@ -11012,20 +11208,6 @@
       "2026-12-03": {
         "emisije": [
           {
-            "content": "Brentford - Arsenal",
-            "time": "00:00",
-            "category": "ENGLESKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
-            "content": "Newcastle - Manchester United",
-            "time": "03:00",
-            "category": "ENGLESKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
             "content": "Atletico Paso - Sevilla",
             "time": "18:00",
             "category": "ŠPANSKI KUP",
@@ -11038,25 +11220,11 @@
             "category": "ŠPANSKI KUP",
             "sport": "Fudbal",
             "description": "uzivo"
-          },
-          {
-            "content": "Brescia - Radnički",
-            "time": "23:00",
-            "category": "Liga šampiona",
-            "sport": "Vaterpolo",
-            "description": "snimak"
           }
         ]
       },
       "2026-12-04": {
         "emisije": [
-          {
-            "content": "Kaiserslautern - Freiburg",
-            "time": "00:30",
-            "category": "NEMAČKI KUP",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
           {
             "content": "Dinamo Makhachkala - Krylya Sovetov",
             "time": "17:30",
@@ -11070,13 +11238,6 @@
             "category": "POLJSKA LIGA",
             "sport": "Fudbal",
             "description": "uzivo"
-          },
-          {
-            "content": "Arminia Bielefeld - Dresden",
-            "time": "23:00",
-            "category": "NEMAČKA 2. LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
           }
         ]
       }
