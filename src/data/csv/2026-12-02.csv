@@ -49,11 +49,11 @@ Datum,Vreme,Kanal,Sport,Ekipe,Takmičenje
 03.12.,01:30,Arena Premium 3,Fudbal,Bahia - Atletico MG,BRAZILSKA LIGA
 03.12.,10:00,Arena Premium 1,Mali fudbal,Stari Grad,ARENINA LIGA ŠAMPIONA
 03.12.,12:30,Arena Premium 2,Odbojka,Enisey - Dinamo-Ak Bars,RUSKA LIGA (Ž)
-03.12.,18:00,Arena 1X2,Fudbal,Atletico Paso - Sevilla,ŠPANSKI KUP
 03.12.,18:30,Arena Premium 2,Košarka,Efes - Valencia,EVROLIGA
 03.12.,18:45,Arena Premium 1,Košarka,Fenerbahce - Crvena zvezda,EVROLIGA
 03.12.,19:00,Arena Premium 5,Rukomet,Danska - Španija,EVROPSKO PRVENSTVO (Ž)
 03.12.,19:00,Arena Sport 1,Odbojka,TENT Obrenovac - Scandicci,LIGA ŠAMPIONA Ž
+03.12.,19:00,Arena 1X2,Fudbal,Atletico Paso - Sevilla,ŠPANSKI KUP
 03.12.,19:45,Arena Premium 3,Košarka,Hapoel Tel Aviv - Milano,EVROLIGA
 03.12.,20:00,Arena Premium 4,Košarka,Bayern - Paris,EVROLIGA
 03.12.,20:00,Arena Sport 3,Rukomet,Mađarska - Crna Gora,EVROPSKO PRVENSTVO (Ž)
@@ -86,17 +86,18 @@ Datum,Vreme,Kanal,Sport,Ekipe,Takmičenje
 04.12.,19:00,Arena Sport 10,Košarka,Hercegovac - Kolubara,KLS
 04.12.,19:30,Arena Sport 5,Fudbal,Altach - Salzburg,AUSTRIJSKA LIGA
 04.12.,20:00,Arena Sport 3,Rukomet,Norveška - Rumunija,EVROPSKO PRVENSTVO (Ž)
+04.12.,20:00,Arena Sport 7,Fudbal,Montpellier - Nantes,FRANCUSKA 2. LIGA
 04.12.,20:00,Arena Sport 9,Odbojka,Crvena zvezda - Napredak 037,SUPERLIGA (Ž)
 04.12.,20:15,Arena Premium 1,Košarka,Olympiacos - ASVEL,EVROLIGA
 04.12.,20:30,Arena Premium 3,Rukomet,Slovačka - Srbija,EVROPSKO PRVENSTVO (Ž)
 04.12.,20:30,Arena Premium 5,Fudbal,Bayern - Paderborn,NEMAČKA LIGA
-04.12.,20:30,Arena Sport 4,Fudbal,Pisa - Sampdoria,ITALIJANSKA 2. LIGA
 04.12.,20:30,Arena Sport 6,Košarka,Vienna - SC Derby,ABA LIGA
-04.12.,20:30,Arena 1X2,Fudbal,Zaglebie - Wisla Krakow,POLJSKA LIGA
+04.12.,20:30,Arena 1X2,Fudbal,Pisa - Sampdoria,ITALIJANSKA 2. LIGA
 04.12.,20:45,Arena Premium 4,Fudbal,Bologna - Roma,ITALIJANSKA LIGA
 04.12.,20:45,Arena Sport 2,Fudbal,Toulouse - PSG,FRANCUSKA LIGA
 04.12.,21:00,Arena Premium 2,Fudbal,Alaves - Espanyol,ŠPANSKA LIGA
 04.12.,21:00,Arena Sport 1,Fudbal,Sheffield United - West Ham,CHAMPIONSHIP
+04.12.,21:15,Arena Sport 4,Fudbal,Sporting - Maritimo,PORTUGALSKA LIGA
 05.12.,01:00,Arena Premium 2,Hokej,New York Islanders - San Jose Sharks,NHL
 05.12.,03:30,Arena Sport 8,Golf,"Australian Open, dan 3",DP WORLD TOUR
 05.12.,11:00,Arena Premium 4,Fudbal,Akron - Orenburg,RUSKA LIGA
@@ -111,7 +112,6 @@ Datum,Vreme,Kanal,Sport,Ekipe,Takmičenje
 05.12.,13:30,Arena Sport 3,Košarka,Petkim Spor - Bahcesehir,TURSKA LIGA
 05.12.,14:00,Arena Premium 3,Fudbal,Racing - Deportivo,ŠPANSKA LIGA
 05.12.,14:00,Arena Sport 1,Košarka,Avtodor - Zenit,VTB LIGA
-05.12.,14:00,Arena Sport 2,Fudbal,Montpellier - Nantes,FRANCUSKA 2. LIGA
 05.12.,15:00,Arena Premium 4,Fudbal,Monza - Como,ITALIJANSKA LIGA
 05.12.,15:00,Adrenalin,Moto Sport,Abu Dabi: Kvalifikacije,FORMULA 1
 05.12.,15:30,Arena Premium 5,Fudbal,Multiprenos,NEMAČKA LIGA
@@ -143,7 +143,7 @@ Datum,Vreme,Kanal,Sport,Ekipe,Takmičenje
 05.12.,18:30,Arena Premium 5,Fudbal,Frankfurt - Werder Bremen,NEMAČKA LIGA
 05.12.,18:30,Arena Sport 2,Fudbal,St Mirren - Hearts,ŠKOTSKA LIGA
 05.12.,18:30,Arena Sport 8,Košarka,Tofas - Galatasaray,TURSKA LIGA
-05.12.,19:00,Arena Premium 4,Fudbal,Olympiacos - AEK - ODLOZENA,GRČKA LIGA
+05.12.,19:00,Arena Premium 4,Fudbal,Santa Clara - Porto,PORTUGALSKA LIGA
 05.12.,19:30,Arena Sport 6,Fudbal,Rapid - LASK,AUSTRIJSKA LIGA
 05.12.,20:00,Arena Premium 2,Košarka,Ilirija - Partizan,ABA LIGA
 05.12.,20:00,Arena Sport 3,Rukomet,Flensburg - Melsungen,BUNDESLIGA
@@ -201,6 +201,7 @@ Datum,Vreme,Kanal,Sport,Ekipe,Takmičenje
 06.12.,18:00,Arena Premium 4,Rukomet,Nemačka - Srbija,EVROPSKO PRVENSTVO (Ž)
 06.12.,18:00,Arena Sport 1,Fudbal,Juventus - Udinese,ITALIJANSKA LIGA
 06.12.,18:00,Arena Sport 9,Košarka,Baskonia - Murcia,ŠPANSKA LIGA
+06.12.,18:00,Arena Sport 10,Basket 3x3,Winter U23 League: I stop,BG U23 League
 06.12.,18:30,Arena Premium 3,Fudbal,Getafe - Valencia,ŠPANSKA LIGA
 06.12.,18:30,Arena Sport 3,Fudbal,PAOK - Volos,GRČKA LIGA
 06.12.,19:00,Arena Premium 2,Košarka,Spartak - Dubai,ABA LIGA
@@ -208,13 +209,16 @@ Datum,Vreme,Kanal,Sport,Ekipe,Takmičenje
 06.12.,19:00,Arena Sport 2,Košarka,Unicaja - Valencia,ŠPANSKA LIGA
 06.12.,19:00,Arena Sport 5,Košarka,Pau-Orthez - Paris,FRANCUSKA LIGA
 06.12.,19:15,Arena 1X2,Američki fudbal,Redone Week 13,NFL
-06.12.,20:00,Arena Premium 4,Košarka,Bosna - Cluj,ABA LIGA
+06.12.,20:00,Arena Sport 4,Košarka,Bosna - Cluj,ABA LIGA
 06.12.,20:30,Arena Sport 1,Rukomet,Holandija - Austrija,EVROPSKO PRVENSTVO (Ž)
 06.12.,20:45,Arena Premium 1,Fudbal,Milan - Parma,ITALIJANSKA LIGA
-06.12.,20:45,Arena Premium 3,Fudbal,Marseille - Nice,FRANCUSKA LIGA
-06.12.,21:00,Arena Premium 2,Fudbal,Atletico Madrid - Betis,ŠPANSKA LIGA
+06.12.,20:45,Arena Premium 4,Fudbal,Marseille - Nice,FRANCUSKA LIGA
+06.12.,21:00,Arena Premium 3,Fudbal,Atletico Madrid - Betis,ŠPANSKA LIGA
 06.12.,21:00,Arena Sport 2,Hokej,Pittsburgh Penguins - San Jose Sharks,NHL
+06.12.,21:30,Arena Premium 2,Košarka,Houston - Phoenix,NBA
 06.12.,22:25,Arena Premium 5,Američki fudbal,Minnesota Vikings - Carolina Panthers,NFL
+06.12.,23:00,Arena Premium 1,Fudbal,River Plate - Independiente,ARGENTINSKA LIGA
+07.12.,02:00,Arena Premium 2,Fudbal,Rosario - Boca Juniors,ARGENTINSKA LIGA
 07.12.,02:20,Arena Premium 1,Američki fudbal,Pittsburgh Steelers - Houston Texans,NFL
 07.12.,11:00,Arena Premium 1,Mali fudbal,Niš,ARENINA LIGA ŠAMPIONA
 07.12.,14:30,Arena Premium 5,Odbojka,Uralochka - Zareche-Odintsovo,RUSKA LIGA (Ž)
@@ -223,11 +227,11 @@ Datum,Vreme,Kanal,Sport,Ekipe,Takmičenje
 07.12.,18:30,Arena Premium 2,Fudbal,Venezia - Sassuolo,ITALIJANSKA LIGA
 07.12.,19:00,Arena Premium 3,Košarka,Zadar - Mega,ABA LIGA
 07.12.,19:00,Arena Premium 4,Rukomet,Grčka - Danska,EVROPSKO PRVENSTVO (Ž)
-07.12.,19:00,Arena Sport 3,Fudbal,Wisla Plock - Slask,POLJSKA LIGA
+07.12.,19:00,Arena Sport 3,Fudbal,Viborg - Sonderjyske,DANSKA LIGA
 07.12.,19:00,Arena Sport 4,Fudbal,Anorthosis - AEK,KIPARSKA LIGA
-07.12.,19:00,Arena Sport 5,Fudbal,Omonoia 29th May - Omonoia Nicosia,KIPARSKA LIGA
+07.12.,19:00,Arena 1X2,Fudbal,Wisla Plock - Slask,POLJSKA LIGA
 07.12.,20:00,Arena Premium 5,Rukomet,Island - Mađarska,EVROPSKO PRVENSTVO (Ž)
-07.12.,20:30,Arena Sport 1,Rukomet,Francuska - Farska Ostrva,EVROPSKO PRVENSTVO (Ž)
-07.12.,20:45,Arena Premium 1,Fudbal,Fiorentina - Cagliari,ITALIJANSKA LIGA
-07.12.,21:00,Arena Premium 2,Fudbal,Sevillla - Malaga,ŠPANSKA LIGA
+07.12.,20:30,Arena Sport 1,Fudbal,Guiseley - Notts County,FA CUP
+07.12.,20:45,Arena Premium 2,Fudbal,Fiorentina - Cagliari,ITALIJANSKA LIGA
+07.12.,21:00,Arena Premium 1,Fudbal,Sevillla - Malaga,ŠPANSKA LIGA
 07.12.,21:00,Arena Premium 3,Fudbal,Hibernian - Rangers,ŠKOTSKA LIGA
