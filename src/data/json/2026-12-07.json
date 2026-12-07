@@ -391,29 +391,22 @@
             "description": "uzivo"
           },
           {
-            "content": "Pregled 15. kola",
+            "content": "Pregled dana 08.12",
             "time": "12:00",
-            "category": "ŠPANSKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
-            "content": "Betis - Como",
-            "time": "12:30",
             "category": "UEFA LIGA ŠAMPIONA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
             "content": "Liverpool - Porto",
-            "time": "14:30",
+            "time": "15:00",
             "category": "UEFA LIGA ŠAMPIONA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
             "content": "Pregled dana 09.12.",
-            "time": "16:30",
+            "time": "16:50",
             "category": "UEFA LIGA ŠAMPIONA",
             "sport": "Fudbal",
             "description": "snimak"
@@ -1855,10 +1848,17 @@
             "description": "snimak"
           },
           {
-            "content": "PSV - Atletico Madrid",
+            "content": "Novi huk: 125 godina FK Barselona E01",
             "time": "16:30",
-            "category": "UEFA LIGA ŠAMPIONA",
-            "sport": "Fudbal",
+            "category": "",
+            "sport": "Dokumentarni film",
+            "description": "snimak"
+          },
+          {
+            "content": "Novi huk: 125 godina FK Barselona E02",
+            "time": "17:30",
+            "category": "",
+            "sport": "Dokumentarni film",
             "description": "snimak"
           },
           {
@@ -2105,13 +2105,6 @@
             "content": "Pregled 15. kola",
             "time": "06:00",
             "category": "EVROLIGA",
-            "sport": "Košarka",
-            "description": "snimak"
-          },
-          {
-            "content": "Obradoiro - Bilbao",
-            "time": "07:00",
-            "category": "ŠPANSKA LIGA",
             "sport": "Košarka",
             "description": "snimak"
           },
@@ -7368,16 +7361,9 @@
         "emisije": [
           {
             "content": "Lube - Trentino",
-            "time": "01:00",
+            "time": "01:30",
             "category": "ITALIJANSKA LIGA",
             "sport": "Odbojka",
-            "description": "snimak"
-          },
-          {
-            "content": "Sports Unlimited E48",
-            "time": "03:00",
-            "category": "",
-            "sport": "Moto Sport",
             "description": "snimak"
           },
           {
@@ -10851,6 +10837,13 @@
             "time": "01:00",
             "category": "VTB KUP",
             "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "PSV - Atletico Madrid",
+            "time": "16:30",
+            "category": "UEFA LIGA ŠAMPIONA",
+            "sport": "Fudbal",
             "description": "snimak"
           },
           {
