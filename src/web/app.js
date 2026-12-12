@@ -373,9 +373,9 @@
     document
       .getElementById('drawer-overlay')
       .addEventListener('click', closeDrawer);
-    document.getElementById('theme-btn').addEventListener('click', () => {
+    document.getElementById('theme-btn').addEventListener('click', (e) => {
       toggleTheme();
-      renderApp();
+      e.currentTarget.textContent = isDark ? '☀️' : '🌘';
     });
 
     document
