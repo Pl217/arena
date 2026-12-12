@@ -19,6 +19,11 @@ on:
     - cron: '15 19,20 * * *'
   workflow_dispatch: # Allow manual trigger
 
+# Shared with Archive Data so only one of them commits and pushes at a time
+concurrency:
+  group: data-commits
+  queue: max
+
 permissions:
   contents: write
   pages: write

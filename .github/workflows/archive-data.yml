@@ -1,0 +1,60 @@
+name: Archive Data
+
+on:
+  schedule:
+    # 1st of every month at 03:00 UTC, away from the scrape schedule
+    - cron: '0 3 1 * *'
+  workflow_dispatch: # Allow manual trigger
+
+# Shared with Scrape and Build so only one of them commits and pushes at a time
+concurrency:
+  group: data-commits
+  queue: max
+
+permissions:
+  contents: write
+
+jobs:
+  archive-data:
+    runs-on: ubuntu-latest
+    env:
+      TZ: 'Europe/Belgrade'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Configure Git User
+        run: |
+          git config --global user.name "${{ github.actor }}"
+          git config --global user.email "${{ github.actor }}@users.noreply.github.com"
+
+      - name: Move old data files into YYYY/MM folders
+        id: archive
+        run: |
+          # The current and previous month stay at the top level; the site
+          # build reads the latest day and the day before from there.
+          # In December 2026 this is "2026-11", so files up to October move.
+          KEEP_FROM=$(date -d "$(date +%Y-%m-01) -1 month" +%Y-%m)
+          echo "keep_from=$KEEP_FROM" >> "$GITHUB_OUTPUT"
+
+          shopt -s nullglob
+          for dir in src/data/json src/data/csv; do
+            for file in "$dir"/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].*; do
+              name=$(basename "$file")
+              # "YYYY-MM" strings compare correctly as text
+              if [[ "${name:0:7}" < "$KEEP_FROM" ]]; then
+                target="$dir/${name:0:4}/${name:5:2}"
+                mkdir -p "$target"
+                git mv "$file" "$target/"
+              fi
+            done
+          done
+
+      - name: Commit and push
+        run: |
+          if git diff --staged --quiet; then
+            echo "No data files to archive."
+            exit 0
+          fi
+          git commit -m "Archive data files before ${{ steps.archive.outputs.keep_from }}"
+          git push
