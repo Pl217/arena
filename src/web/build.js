@@ -210,4 +210,7 @@ const build = async () => {
   console.log('Build complete. Generated index.html');
 };
 
-build().catch(console.error);
+build().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
