@@ -102,7 +102,8 @@ export const scrapeAndProcess = async () => {
     const showSchema = z
       .object({
         content: z.string(),
-        time: z.string(),
+        // "HH:MM" only, e.g. "09:05"; no seconds, offsets or "9:05".
+        time: z.iso.time({ precision: -1 }),
         category: z.string(),
         sport: z.string(),
         description: z.string(),
@@ -117,7 +118,9 @@ export const scrapeAndProcess = async () => {
 
     const channelSchema = z
       .object({
-        days: z.record(z.string(), daySchema),
+        // Keys must be real "YYYY-MM-DD" dates, e.g. "2026-12-12";
+        // "2026-1-5" and "2026-01-32" are rejected.
+        days: z.record(z.iso.date(), daySchema),
       })
       .passthrough();
 
