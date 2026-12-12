@@ -129,12 +129,18 @@ export const scrapeAndProcess = async () => {
     const parsedData = tvSchemesSchema.safeParse(rawJson);
 
     if (!parsedData.success) {
-      console.error('Zod JSON validation failed:', parsedData.error.message);
-      return null;
+      throw new Error(
+        `Zod JSON validation failed: ${parsedData.error.message}`
+      );
     }
     // Retain the exactly parsed `rawJson` so the field order remains identical, instead of using `parsedData.data`
     tvSchemes = rawJson;
   } catch (err) {
+    // Only invalid JSON is skipped quietly; a failed validation must reach
+    // the caller so the run exits with code 1.
+    if (!(err instanceof SyntaxError)) {
+      throw err;
+    }
     console.error(`Failed to parse TV_SCHEMES JSON: ${err.message}`);
     return null;
   }
