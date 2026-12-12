@@ -576,6 +576,7 @@
       year: 'numeric',
       month: '2-digit',
       day: '2-digit',
+      timeZone: 'UTC',
     };
     const dateObj = new Date(`${dateStr}T00:00:00Z`);
     return new Intl.DateTimeFormat('sr-Latn-RS', options).format(dateObj);
