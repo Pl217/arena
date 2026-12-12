@@ -201,10 +201,14 @@ const build = async () => {
   );
   const jsContent = await fs.readFile(path.join(webDir, 'app.js'), 'utf-8');
 
-  // Inject
-  let finalHtml = htmlTemplate.replace('/*INJECT_CSS*/', cssContent);
-  finalHtml = finalHtml.replace('/*INJECT_DATA*/', JSON.stringify(finalData));
-  finalHtml = finalHtml.replace('/*INJECT_JS*/', jsContent);
+  // Escape "<" so scraped text can never close the inline <script> early.
+  const dataJson = JSON.stringify(finalData).replaceAll('<', '\\u003c');
+
+  // Inject. Replacer functions insert the text as-is; a plain replacement
+  // string would treat "$&", "$'" or "$$" inside it as special patterns.
+  let finalHtml = htmlTemplate.replace('/*INJECT_CSS*/', () => cssContent);
+  finalHtml = finalHtml.replace('/*INJECT_DATA*/', () => dataJson);
+  finalHtml = finalHtml.replace('/*INJECT_JS*/', () => jsContent);
 
   await fs.writeFile(path.join(outDir, 'index.html'), finalHtml);
   console.log('Build complete. Generated index.html');
