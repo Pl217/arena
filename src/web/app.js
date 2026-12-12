@@ -29,8 +29,18 @@
     };
   };
 
-  const nowBg = getBelgradeDate();
-  const todayStr = nowBg.dateStr;
+  const todayStr = getBelgradeDate().dateStr;
+
+  // The date list and "today" are computed once from the load date. If the
+  // tab comes back after midnight, reload to get the new day and schedule.
+  document.addEventListener('visibilitychange', () => {
+    if (
+      document.visibilityState === 'visible' &&
+      getBelgradeDate().dateStr !== todayStr
+    ) {
+      location.reload();
+    }
+  });
 
   const availableDates = Object.keys(eventsByDay).toSorted();
   let maxDateStr =
@@ -916,8 +926,9 @@
   };
 
   const scrollToCurrentTime = () => {
-    let targetHour = nowBg.hour - 2;
-    let targetMinute = nowBg.minute;
+    const now = getBelgradeDate();
+    let targetHour = now.hour - 2;
+    let targetMinute = now.minute;
 
     if (targetHour < 0) {
       targetHour = 0;
