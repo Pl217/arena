@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" />
     <title>Arena sport TV raspored</title>
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
@@ -11,6 +12,30 @@
     <style>
       /*INJECT_CSS*/
     </style>
+    <script>
+      // Runs before <body> renders so a reload never flashes the wrong theme.
+      // A saved choice wins; otherwise follow the system preference.
+      // The browser bar takes --bg-color from CSS whenever the theme changes.
+      (() => {
+        const root = document.documentElement;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        const syncThemeColor = () => {
+          meta.content = getComputedStyle(root)
+            .getPropertyValue('--bg-color')
+            .trim();
+        };
+        new MutationObserver(syncThemeColor).observe(root, {
+          attributeFilter: ['class'],
+        });
+
+        const saved = localStorage.getItem('theme');
+        root.classList.toggle(
+          'dark',
+          saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        );
+        syncThemeColor();
+      })();
+    </script>
   </head>
   <body>
     <div id="app"></div>

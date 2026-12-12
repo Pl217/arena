@@ -229,7 +229,8 @@
     localStorage.setItem('tvFilters', JSON.stringify(savedFilters));
   };
 
-  let isDark = localStorage.getItem('theme') === 'dark';
+  // The initial theme is picked by the inline script in <head>.
+  let isDark = document.documentElement.classList.contains('dark');
   const applyTheme = () => {
     if (isDark) {
       document.documentElement.classList.add('dark');
@@ -238,6 +239,21 @@
     }
   };
   applyTheme();
+
+  // Follow live system theme changes until the user picks a theme.
+  window
+    .matchMedia('(prefers-color-scheme: dark)')
+    .addEventListener('change', (e) => {
+      if (localStorage.getItem('theme')) {
+        return;
+      }
+      isDark = e.matches;
+      applyTheme();
+      const themeBtn = document.getElementById('theme-btn');
+      if (themeBtn) {
+        themeBtn.textContent = isDark ? '☀️' : '🌘';
+      }
+    });
 
   const toggleTheme = () => {
     isDark = !isDark;
