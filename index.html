@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" />
     <title>Arena sport TV raspored</title>
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
@@ -518,6 +519,30 @@ body {
 }
 
     </style>
+    <script>
+      // Runs before <body> renders so a reload never flashes the wrong theme.
+      // A saved choice wins; otherwise follow the system preference.
+      // The browser bar takes --bg-color from CSS whenever the theme changes.
+      (() => {
+        const root = document.documentElement;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        const syncThemeColor = () => {
+          meta.content = getComputedStyle(root)
+            .getPropertyValue('--bg-color')
+            .trim();
+        };
+        new MutationObserver(syncThemeColor).observe(root, {
+          attributeFilter: ['class'],
+        });
+
+        const saved = localStorage.getItem('theme');
+        root.classList.toggle(
+          'dark',
+          saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        );
+        syncThemeColor();
+      })();
+    </script>
   </head>
   <body>
     <div id="app"></div>
@@ -554,8 +579,18 @@ body {
     };
   };
 
-  const nowBg = getBelgradeDate();
-  const todayStr = nowBg.dateStr;
+  const todayStr = getBelgradeDate().dateStr;
+
+  // The date list and "today" are computed once from the load date. If the
+  // tab comes back after midnight, reload to get the new day and schedule.
+  document.addEventListener('visibilitychange', () => {
+    if (
+      document.visibilityState === 'visible' &&
+      getBelgradeDate().dateStr !== todayStr
+    ) {
+      location.reload();
+    }
+  });
 
   const availableDates = Object.keys(eventsByDay).toSorted();
   let maxDateStr =
@@ -754,7 +789,8 @@ body {
     localStorage.setItem('tvFilters', JSON.stringify(savedFilters));
   };
 
-  let isDark = localStorage.getItem('theme') === 'dark';
+  // The initial theme is picked by the inline script in <head>.
+  let isDark = document.documentElement.classList.contains('dark');
   const applyTheme = () => {
     if (isDark) {
       document.documentElement.classList.add('dark');
@@ -763,6 +799,21 @@ body {
     }
   };
   applyTheme();
+
+  // Follow live system theme changes until the user picks a theme.
+  window
+    .matchMedia('(prefers-color-scheme: dark)')
+    .addEventListener('change', (e) => {
+      if (localStorage.getItem('theme')) {
+        return;
+      }
+      isDark = e.matches;
+      applyTheme();
+      const themeBtn = document.getElementById('theme-btn');
+      if (themeBtn) {
+        themeBtn.textContent = isDark ? '☀️' : '🌘';
+      }
+    });
 
   const toggleTheme = () => {
     isDark = !isDark;
@@ -882,9 +933,9 @@ body {
     document
       .getElementById('drawer-overlay')
       .addEventListener('click', closeDrawer);
-    document.getElementById('theme-btn').addEventListener('click', () => {
+    document.getElementById('theme-btn').addEventListener('click', (e) => {
       toggleTheme();
-      renderApp();
+      e.currentTarget.textContent = isDark ? '☀️' : '🌘';
     });
 
     document
@@ -1085,6 +1136,7 @@ body {
       year: 'numeric',
       month: '2-digit',
       day: '2-digit',
+      timeZone: 'UTC',
     };
     const dateObj = new Date(`${dateStr}T00:00:00Z`);
     return new Intl.DateTimeFormat('sr-Latn-RS', options).format(dateObj);
@@ -1424,8 +1476,9 @@ body {
   };
 
   const scrollToCurrentTime = () => {
-    let targetHour = nowBg.hour - 2;
-    let targetMinute = nowBg.minute;
+    const now = getBelgradeDate();
+    let targetHour = now.hour - 2;
+    let targetMinute = now.minute;
 
     if (targetHour < 0) {
       targetHour = 0;
