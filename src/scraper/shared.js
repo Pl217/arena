@@ -99,30 +99,24 @@ export const scrapeAndProcess = async () => {
   try {
     const rawJson = JSON.parse(schemesMatch[1]);
 
-    const showSchema = z
-      .object({
-        content: z.string(),
-        // "HH:MM" only, e.g. "09:05"; no seconds, offsets or "9:05".
-        time: z.iso.time({ precision: -1 }),
-        category: z.string(),
-        sport: z.string(),
-        description: z.string(),
-      })
-      .passthrough();
+    const showSchema = z.looseObject({
+      content: z.string(),
+      // "HH:MM" only, e.g. "09:05"; no seconds, offsets or "9:05".
+      time: z.iso.time({ precision: -1 }),
+      category: z.string(),
+      sport: z.string(),
+      description: z.string(),
+    });
 
-    const daySchema = z
-      .object({
-        emisije: z.array(showSchema),
-      })
-      .passthrough();
+    const daySchema = z.looseObject({
+      emisije: z.array(showSchema),
+    });
 
-    const channelSchema = z
-      .object({
-        // Keys must be real "YYYY-MM-DD" dates, e.g. "2026-12-12";
-        // "2026-1-5" and "2026-01-32" are rejected.
-        days: z.record(z.iso.date(), daySchema),
-      })
-      .passthrough();
+    const channelSchema = z.looseObject({
+      // Keys must be real "YYYY-MM-DD" dates, e.g. "2026-12-12";
+      // "2026-1-5" and "2026-01-32" are rejected.
+      days: z.record(z.iso.date(), daySchema),
+    });
 
     const tvSchemesSchema = z.record(z.string(), channelSchema);
 
