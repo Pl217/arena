@@ -32,6 +32,8 @@ permissions:
 jobs:
   scrape-and-build:
     runs-on: ubuntu-latest
+    outputs:
+      has_build_changes: ${{ steps.build_commit.outputs.has_build_changes }}
     # Set the timezone for the entire job
     env:
       TZ: 'Europe/Belgrade'
@@ -128,7 +130,20 @@ jobs:
         with:
           path: '_site'
 
+  # Deploying in its own job, after the build job has finished, gives the
+  # uploaded artifact time to show up. Deploying in the same job right after
+  # the upload once failed with "No artifacts named github-pages were found".
+  deploy:
+    needs: scrape-and-build
+    if: needs.scrape-and-build.outputs.has_build_changes == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
-        if: steps.build_commit.outputs.has_build_changes == 'true'
         id: deployment
         uses: actions/deploy-pages@v5
