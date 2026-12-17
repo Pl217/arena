@@ -58,7 +58,7 @@ const build = async () => {
   }
 
   // Process data
-  const eventsByDay = {};
+  const liveByDay = {};
   const recordingsByMatch = {};
   const sportsAndLeagues = {};
 
@@ -93,7 +93,7 @@ const build = async () => {
 
         const eventObj = {
           time: em.time,
-          channel,
+          channels: [channel],
           content: em.content.trim(),
           category,
           sport,
@@ -106,10 +106,20 @@ const build = async () => {
           }
           sportsAndLeagues[sportKey].allLeagues.add(category);
 
-          if (!eventsByDay[date]) {
-            eventsByDay[date] = [];
+          // The same live event shown at the same time on several channels
+          // becomes one entry listing all of those channels.
+          if (!liveByDay[date]) {
+            liveByDay[date] = new Map();
           }
-          eventsByDay[date].push(eventObj);
+          const liveKey = `${eventObj.time}|${eventObj.sport}|${eventObj.category}|${eventObj.content}`;
+          const existing = liveByDay[date].get(liveKey);
+          if (existing) {
+            if (!existing.channels.includes(channel)) {
+              existing.channels.push(channel);
+            }
+          } else {
+            liveByDay[date].set(liveKey, eventObj);
+          }
         } else if (eventObj.desc === 'snimak') {
           const matchKey = `${eventObj.sport}|${eventObj.category}|${eventObj.content}`;
           if (!recordingsByMatch[matchKey]) {
@@ -118,7 +128,7 @@ const build = async () => {
           recordingsByMatch[matchKey].push({
             date,
             time: eventObj.time,
-            channel: eventObj.channel,
+            channel,
           });
         }
       }
@@ -163,12 +173,19 @@ const build = async () => {
     return 100;
   };
 
-  for (const date in eventsByDay) {
-    eventsByDay[date] = eventsByDay[date].toSorted((a, b) => {
+  const eventsByDay = {};
+  for (const date in liveByDay) {
+    const events = [...liveByDay[date].values()].map((ev) => ({
+      ...ev,
+      channels: ev.channels.toSorted(
+        (a, b) => getChannelRank(a) - getChannelRank(b)
+      ),
+    }));
+    eventsByDay[date] = events.toSorted((a, b) => {
       if (a.time !== b.time) {
         return a.time.localeCompare(b.time, 'sr-Latn-RS');
       }
-      return getChannelRank(a.channel) - getChannelRank(b.channel);
+      return getChannelRank(a.channels[0]) - getChannelRank(b.channels[0]);
     });
   }
 

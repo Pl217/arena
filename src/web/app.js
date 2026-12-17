@@ -747,19 +747,21 @@
       const channelWrapperEl = document.createElement('div');
       channelWrapperEl.className = 'channel-wrapper';
 
-      const logoSrc = getChannelLogo(ev.channel);
-      if (logoSrc) {
-        const logoImg = document.createElement('img');
-        logoImg.className = 'channel-logo';
-        logoImg.src = logoSrc;
-        logoImg.alt = ev.channel;
-        logoImg.loading = 'lazy';
-        channelWrapperEl.appendChild(logoImg);
-      } else {
-        const channelEl = document.createElement('span');
-        channelEl.className = 'event-channel';
-        channelEl.textContent = ev.channel;
-        channelWrapperEl.appendChild(channelEl);
+      for (const channel of ev.channels) {
+        const logoSrc = getChannelLogo(channel);
+        if (logoSrc) {
+          const logoImg = document.createElement('img');
+          logoImg.className = 'channel-logo';
+          logoImg.src = logoSrc;
+          logoImg.alt = channel;
+          logoImg.loading = 'lazy';
+          channelWrapperEl.appendChild(logoImg);
+        } else {
+          const channelEl = document.createElement('span');
+          channelEl.className = 'event-channel';
+          channelEl.textContent = channel;
+          channelWrapperEl.appendChild(channelEl);
+        }
       }
 
       const sportEl = document.createElement('span');
