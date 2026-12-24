@@ -987,8 +987,15 @@
           },
           {
             "content": "Golden State - Denver",
-            "time": "21:00",
+            "time": "20:30",
             "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 19. kola",
+            "time": "23:00",
+            "category": "EVROLIGA",
             "sport": "Košarka",
             "description": "snimak"
           }
@@ -1729,9 +1736,9 @@
             "description": "uzivo"
           },
           {
-            "content": "Na Klupi: Boštjan Nachbar - drugi deo",
+            "content": "NBA Action",
             "time": "21:00",
-            "category": "",
+            "category": "NBA",
             "sport": "Košarka",
             "description": "snimak"
           },
@@ -1877,8 +1884,8 @@
             "description": "uzivo"
           },
           {
-            "content": "PAOK - Bahcesehir",
-            "time": "19:30",
+            "content": "Budućnost - Trento",
+            "time": "19:00",
             "category": "EVROKUP",
             "sport": "Košarka",
             "description": "uzivo"
@@ -2003,13 +2010,6 @@
           {
             "content": "Ulm - PAOK",
             "time": "00:30",
-            "category": "EVROKUP",
-            "sport": "Košarka",
-            "description": "snimak"
-          },
-          {
-            "content": "London - Cluj",
-            "time": "02:30",
             "category": "EVROKUP",
             "sport": "Košarka",
             "description": "snimak"
@@ -2233,7 +2233,7 @@
             "description": "snimak"
           },
           {
-            "content": "Minnesota - Oklahoma City",
+            "content": "Golden State - Denver",
             "time": "09:00",
             "category": "NBA",
             "sport": "Košarka",
@@ -2340,6 +2340,20 @@
             "category": "VTB LIGA",
             "sport": "Košarka",
             "description": "uzivo"
+          },
+          {
+            "content": "Na Klupi: Boštjan Nachbar - prvi deo",
+            "time": "18:00",
+            "category": "",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Na Klupi: Boštjan Nachbar - drugi deo",
+            "time": "18:30",
+            "category": "",
+            "sport": "Košarka",
+            "description": "snimak"
           },
           {
             "content": "Zlatibor - Vojvodina",
@@ -2636,7 +2650,7 @@
           },
           {
             "content": "Sevilla - Racing",
-            "time": "09:00",
+            "time": "08:00",
             "category": "ŠPANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
@@ -2939,13 +2953,6 @@
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
-          },
-          {
-            "content": "Dinamo-Ak Bars - Dinamo Krasnodar",
-            "time": "15:00",
-            "category": "RUSKA LIGA (Ž)",
-            "sport": "Odbojka",
-            "description": "uzivo"
           },
           {
             "content": "NFL Game Day ep. 16",
@@ -3633,6 +3640,94 @@
             "category": "ATP/WTA 1000 - Miami",
             "sport": "Tenis",
             "description": "snimak"
+          },
+          {
+            "content": "Finale",
+            "time": "20:00",
+            "category": "ATP 500 - Munich",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale",
+            "time": "22:00",
+            "category": "ATP 500 - Barcelona",
+            "sport": "Tenis",
+            "description": "snimak"
+          }
+        ]
+      },
+      "2026-12-29": {
+        "emisije": [
+          {
+            "content": "Sinner - Medvedev",
+            "time": "00:00",
+            "category": "ATP/WTA 1000 - Rome",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Kostyuk - Potapova",
+            "time": "03:00",
+            "category": "ATP/WTA 1000 - Madrid",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Gauff - Svitolina",
+            "time": "05:00",
+            "category": "ATP/WTA 1000 - Rome",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Ruud - Darderi",
+            "time": "08:00",
+            "category": "ATP/WTA 1000 - Rome",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Sinner - Ruud",
+            "time": "10:00",
+            "category": "ATP/WTA 1000 - Rome",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Četvrtfinale 1",
+            "time": "13:00",
+            "category": "ATP 500 - Hamburg",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Četvrtfinale 2",
+            "time": "16:00",
+            "category": "ATP 500 - Hamburg",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Četvrtfinale 3",
+            "time": "18:00",
+            "category": "ATP 500 - Hamburg",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Četvrtfinale 4",
+            "time": "21:00",
+            "category": "ATP 500 - Hamburg",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Polufinale 1",
+            "time": "23:00",
+            "category": "ATP 500 - Hamburg",
+            "sport": "Tenis",
+            "description": "snimak"
           }
         ]
       }
@@ -4186,24 +4281,171 @@
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
+          },
+          {
+            "content": "Sheffield United - Middlesbrough",
+            "time": "06:00",
+            "category": "CHAMPIONSHIP",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Peterborough - Wycombe",
+            "time": "08:00",
+            "category": "LEAGUE ONE",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Hearts - Hibernian",
+            "time": "10:00",
+            "category": "ŠKOTSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Aston Villa - Leeds",
+            "time": "12:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "The Big Interview - Timber brothers",
+            "time": "14:00",
+            "category": "",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Crystal Palace - Arsenal",
+            "time": "14:30",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Klasici Premijer Lige: Crystal Palace - Arsenal, 2016/17",
+            "time": "16:30",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Sheffield United - Middlesbrough",
+            "time": "17:00",
+            "category": "CHAMPIONSHIP",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Everton - Sunderland",
+            "time": "19:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Fulham - Brighton",
+            "time": "21:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Kilmarnock - Rangers",
+            "time": "23:00",
+            "category": "ŠKOTSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
           }
         ]
       },
       "2026-12-29": {
         "emisije": [
           {
-            "content": "Budućnost - Trento",
+            "content": "Manchester United - Nottingham Forest",
+            "time": "02:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Ipswich - Brentford",
+            "time": "04:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Tottenham - Bournemouth",
+            "time": "06:00",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Peterborough - Wycombe",
+            "time": "08:00",
+            "category": "LEAGUE ONE",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Crystal Palace - Arsenal",
+            "time": "10:30",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Everton - Sunderland",
+            "time": "12:30",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Hull - Liverpool",
+            "time": "14:30",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "The Big Interview - Timber brothers",
+            "time": "16:30",
+            "category": "",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Oni žive za fudbal ep. 261",
+            "time": "17:00",
+            "category": "",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "PL Stories - Hall of fame: Sol Campbell",
+            "time": "17:30",
+            "category": "ENGLESKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 23. kola - Boxing day",
             "time": "19:00",
+            "category": "CHAMPIONSHIP",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "PAOK - Bahcesehir",
+            "time": "19:30",
             "category": "EVROKUP",
             "sport": "Košarka",
             "description": "uzivo"
-          },
-          {
-            "content": "Pregled 20. kola",
-            "time": "21:30",
-            "category": "ŠKOTSKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
           },
           {
             "content": "Benfica - Sporting",
@@ -4211,6 +4453,13 @@
             "category": "PORTUGALSKA LIGA",
             "sport": "Fudbal",
             "description": "uzivo"
+          },
+          {
+            "content": "Pregled 20. kola",
+            "time": "23:45",
+            "category": "ŠKOTSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
           }
         ]
       }
@@ -4787,16 +5036,16 @@
             "description": "snimak"
           },
           {
-            "content": "Parma - Roma",
+            "content": "Malaga - Barcelona",
             "time": "20:00",
-            "category": "ITALIJANSKA LIGA",
+            "category": "ŠPANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
-            "content": "Malaga - Barcelona",
+            "content": "Parma - Roma",
             "time": "22:00",
-            "category": "ŠPANSKA LIGA",
+            "category": "ITALIJANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           }
@@ -4805,21 +5054,21 @@
       "2026-12-29": {
         "emisije": [
           {
-            "content": "Milan - Inter",
+            "content": "Real Madrid - Sevilla",
             "time": "00:00",
+            "category": "ŠPANSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Milan - Inter",
+            "time": "02:00",
             "category": "ITALIJANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
             "content": "Atletico Madrid - Betis",
-            "time": "02:00",
-            "category": "ŠPANSKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
-            "content": "Real Madrid - Sevilla",
             "time": "04:00",
             "category": "ŠPANSKA LIGA",
             "sport": "Fudbal",
@@ -4847,9 +5096,9 @@
             "description": "snimak"
           },
           {
-            "content": "Inter - Monza",
+            "content": "Porto - Nacional",
             "time": "12:00",
-            "category": "ITALIJANSKA LIGA",
+            "category": "PORTUGALSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -6006,14 +6255,14 @@
             "description": "snimak"
           },
           {
-            "content": "Ajax - Atalanta",
+            "content": "Hearts - Borac",
             "time": "20:00",
             "category": "UEFA LIGA KONFERENCIJA",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
-            "content": "Hearts - Borac",
+            "content": "Ajax - Atalanta",
             "time": "22:00",
             "category": "UEFA LIGA KONFERENCIJA",
             "sport": "Fudbal",
@@ -6066,16 +6315,16 @@
             "description": "snimak"
           },
           {
-            "content": "Feyenoord - Como",
+            "content": "Juventus - Omonia",
             "time": "10:30",
-            "category": "UEFA LIGA ŠAMPIONA",
+            "category": "UEFA LIGA EVROPE",
             "sport": "Fudbal",
             "description": "snimak"
           },
           {
-            "content": "Juventus - Omonia",
+            "content": "Roma - Real Madrid",
             "time": "12:30",
-            "category": "UEFA LIGA EVROPE",
+            "category": "UEFA LIGA ŠAMPIONA",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -6094,7 +6343,7 @@
             "description": "snimak"
           },
           {
-            "content": "Roma - Real Madrid",
+            "content": "Feyenoord - Como",
             "time": "18:30",
             "category": "UEFA LIGA ŠAMPIONA",
             "sport": "Fudbal",
@@ -6341,9 +6590,9 @@
             "description": "snimak"
           },
           {
-            "content": "Tofas - Napoli",
+            "content": "Galatasaray - Cibona",
             "time": "11:00",
-            "category": "EVROKUP",
+            "category": "FIBA LIGA ŠAMPIONA",
             "sport": "Košarka",
             "description": "snimak"
           },
@@ -6362,7 +6611,7 @@
             "description": "snimak"
           },
           {
-            "content": "Porto - Bonn",
+            "content": "Unicaja - Juventus",
             "time": "18:00",
             "category": "FIBA LIGA ŠAMPIONA",
             "sport": "Košarka",
@@ -6577,6 +6826,34 @@
             "description": "snimak"
           },
           {
+            "content": "Dubai - Panathinaikos",
+            "time": "06:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Zalgiris - Valencia",
+            "time": "08:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 16. kola",
+            "time": "10:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Winter U23 League: Finale 1. dan",
+            "time": "11:00",
+            "category": "BG U23 League",
+            "sport": "Basket 3x3",
+            "description": "snimak"
+          },
+          {
             "content": "Runda 3, dan 15, popodnevna sesija",
             "time": "13:30",
             "category": "SVETSKO PRVENSTVO",
@@ -6601,6 +6878,55 @@
       },
       "2026-12-29": {
         "emisije": [
+          {
+            "content": "Bursaspor - Petkim Spor",
+            "time": "00:00",
+            "category": "TURSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "PAOK - Panathinaikos",
+            "time": "02:00",
+            "category": "GRČKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Paris - Saint-Quentin",
+            "time": "04:00",
+            "category": "FRANCUSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Crvena zvezda - Baskonia",
+            "time": "06:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Bayern - Olympiacos",
+            "time": "08:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 17. kola",
+            "time": "10:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Winter U23 League: Finale 2. dan",
+            "time": "11:00",
+            "category": "BG U23 League",
+            "sport": "Basket 3x3",
+            "description": "snimak"
+          },
           {
             "content": "Runda 3, dan 16, popodnevna sesija",
             "time": "13:30",
@@ -6940,6 +7266,13 @@
             "content": "Crvena zvezda - Vojvodina",
             "time": "19:00",
             "category": "SUPERLIGA",
+            "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
+            "content": "Ziraat - Istanbul Genclik",
+            "time": "21:00",
+            "category": "TURSKA LIGA",
             "sport": "Odbojka",
             "description": "snimak"
           },
@@ -7446,13 +7779,6 @@
             "time": "18:00",
             "category": "RUSKA LIGA",
             "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
-            "content": "Dinamo-Ak Bars - Dinamo Krasnodar",
-            "time": "20:00",
-            "category": "RUSKA LIGA (Ž)",
-            "sport": "Odbojka",
             "description": "snimak"
           },
           {
@@ -8528,7 +8854,7 @@
             "description": "snimak"
           },
           {
-            "content": "Budva - Radnički",
+            "content": "Budva - Šabac",
             "time": "04:15",
             "category": "Regionalna vaterpolo liga",
             "sport": "Vaterpolo",
@@ -8837,11 +9163,64 @@
             "description": "snimak"
           },
           {
+            "content": "Šabac - Novi Beograd",
+            "time": "12:00",
+            "category": "Regionalna vaterpolo liga",
+            "sport": "Vaterpolo",
+            "description": "snimak"
+          },
+          {
+            "content": "Partizan - Radnički",
+            "time": "13:15",
+            "category": "Regionalna vaterpolo liga",
+            "sport": "Vaterpolo",
+            "description": "snimak"
+          },
+          {
+            "content": "Bekament BB - Partizan",
+            "time": "16:30",
+            "category": "SUPERLIGA SRBIJE Ž",
+            "sport": "Rukomet",
+            "description": "snimak"
+          },
+          {
             "content": "Borac  - SPD Radnički",
             "time": "18:00",
             "category": "KLS",
             "sport": "Košarka",
             "description": "uzivo"
+          }
+        ]
+      },
+      "2026-12-29": {
+        "emisije": [
+          {
+            "content": "Crvena zvezda - Vojvodina",
+            "time": "00:00",
+            "category": "SUPERLIGA",
+            "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
+            "content": "Borac  - SPD Radnički",
+            "time": "08:00",
+            "category": "KLS",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Zlatibor - Vojvodina",
+            "time": "16:00",
+            "category": "KLS",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Crvena zvezda - Vojvodina",
+            "time": "18:00",
+            "category": "SUPERLIGA",
+            "sport": "Odbojka",
+            "description": "snimak"
           }
         ]
       }
@@ -9073,7 +9452,7 @@
             "description": "snimak"
           },
           {
-            "content": "Spartan World Championship 2026: Chiang Rai Super",
+            "content": "Spartan World Championship 2026: Abu Dhabi Beast",
             "time": "23:30",
             "category": "",
             "sport": "Ekstremni sportovi",
@@ -9551,11 +9930,67 @@
             "description": "snimak"
           },
           {
+            "content": "Reli Monte Karlo, pregled",
+            "time": "06:00",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Švedska - Live Stage 1",
+            "time": "07:00",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Švedska - Live Stage 2",
+            "time": "08:00",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Švedska - Live Stage 3",
+            "time": "09:00",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Švedska - Live Stage 4",
+            "time": "10:00",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Reli Švedska, pregled",
+            "time": "11:30",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
             "content": "Runda 3, dan 15, popodnevna sesija",
             "time": "13:30",
             "category": "SVETSKO PRVENSTVO",
             "sport": "Pikado",
             "description": "uzivo"
+          },
+          {
+            "content": "Red Bull: 444 Dana",
+            "time": "17:30",
+            "category": "",
+            "sport": "Skokovi u vodu",
+            "description": "snimak"
+          },
+          {
+            "content": "Sports Unlimited E51",
+            "time": "18:30",
+            "category": "",
+            "sport": "Moto Sport",
+            "description": "snimak"
           },
           {
             "content": "Runda 3, dan 15, večernja sesija",
@@ -9569,10 +10004,73 @@
       "2026-12-29": {
         "emisije": [
           {
-            "content": "Brazil: Kvalifikacije",
-            "time": "12:00",
-            "category": "FORMULA 1",
+            "content": "Charlotte",
+            "time": "00:00",
+            "category": "NASCAR CUP SERIES",
             "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Red Bull: Mechanics of creativity",
+            "time": "05:30",
+            "category": "",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Kenija - Live Stage 1",
+            "time": "06:00",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Kenija - Live Stage 3",
+            "time": "07:00",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Kenija - Live Stage 4",
+            "time": "08:00",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Kenija - Live Stage 5",
+            "time": "09:00",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Reli Kenija, pregled",
+            "time": "10:30",
+            "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Red Bull: Making the soloist S01E01",
+            "time": "11:30",
+            "category": "",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Red Bull: Making the soloist S01E02",
+            "time": "12:00",
+            "category": "",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Red Bull: Making the soloist S01E03",
+            "time": "12:30",
+            "category": "",
+            "sport": "Ekstremni sportovi",
             "description": "snimak"
           },
           {
@@ -9615,13 +10113,6 @@
       },
       "2026-12-26": {
         "emisije": [
-          {
-            "content": "Golden State - Denver",
-            "time": "11:00",
-            "category": "NBA",
-            "sport": "Košarka",
-            "description": "snimak"
-          },
           {
             "content": "Multiprenos",
             "time": "16:00",
