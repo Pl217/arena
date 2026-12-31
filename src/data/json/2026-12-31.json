@@ -215,17 +215,10 @@
             "description": "snimak"
           },
           {
-            "content": "Pregled 20. kola",
-            "time": "09:00",
-            "category": "EVROLIGA",
-            "sport": "Košarka",
-            "description": "snimak"
-          },
-          {
-            "content": "Real Madrid - Olympiacos, finale",
-            "time": "10:00",
-            "category": "EVROLIGA",
-            "sport": "Košarka",
+            "content": "Globe Soccer Awards",
+            "time": "09:30",
+            "category": "",
+            "sport": "Fudbal",
             "description": "snimak"
           },
           {
@@ -535,13 +528,6 @@
             "description": "snimak"
           },
           {
-            "content": "Real Madrid - Getafe",
-            "time": "10:00",
-            "category": "ŠPANSKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
             "content": "Uralmash - Zenit",
             "time": "12:00",
             "category": "VTB LIGA",
@@ -564,15 +550,8 @@
           },
           {
             "content": "Pregled 15. kola",
-            "time": "18:30",
+            "time": "19:30",
             "category": "FRANCUSKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
-            "content": "Pregled 17. kola",
-            "time": "19:00",
-            "category": "ITALIJANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -582,6 +561,13 @@
             "category": "ŠPANSKA LIGA",
             "sport": "Fudbal",
             "description": "uzivo"
+          },
+          {
+            "content": "Denver - Detroit",
+            "time": "23:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
           }
         ]
       },
@@ -612,13 +598,6 @@
             "content": "Parma - Napoli",
             "time": "08:00",
             "category": "ITALIJANSKA LIGA",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
-            "content": "Rayo Vallecano - Atletico Madrid",
-            "time": "10:00",
-            "category": "ŠPANSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
           },
@@ -933,9 +912,9 @@
             "description": "snimak"
           },
           {
-            "content": "Crvena zvezda - Mega, finale",
+            "content": "Real Madrid - Olympiacos, finale",
             "time": "06:00",
-            "category": "KUP RADIVOJA KORAĆA",
+            "category": "EVROLIGA",
             "sport": "Košarka",
             "description": "snimak"
           },
@@ -1246,8 +1225,22 @@
             "description": "snimak"
           },
           {
+            "content": "Denver - New York",
+            "time": "10:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
             "content": "NBA Daily",
             "time": "12:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Denver - Detroit",
+            "time": "12:15",
             "category": "NBA",
             "sport": "Košarka",
             "description": "snimak"
@@ -1320,8 +1313,22 @@
             "description": "snimak"
           },
           {
+            "content": "Philadelphia - Atlanta",
+            "time": "10:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
             "content": "NBA Daily",
             "time": "12:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Denver - New York",
+            "time": "12:15",
             "category": "NBA",
             "sport": "Košarka",
             "description": "snimak"
@@ -2204,13 +2211,6 @@
             "description": "snimak"
           },
           {
-            "content": "Hapoel Jerusalem - Le Mans",
-            "time": "11:00",
-            "category": "EVROKUP",
-            "sport": "Košarka",
-            "description": "snimak"
-          },
-          {
             "content": "Pregled nedelje: Week 16",
             "time": "13:00",
             "category": "NFL",
@@ -2626,11 +2626,32 @@
             "description": "snimak"
           },
           {
+            "content": "Denver - Detroit",
+            "time": "16:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
             "content": "Niš - Borac",
             "time": "18:00",
             "category": "KLS",
             "sport": "Košarka",
             "description": "uzivo"
+          },
+          {
+            "content": "Pregled 16. kola",
+            "time": "20:30",
+            "category": "PORTUGALSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 17. kola",
+            "time": "22:00",
+            "category": "ITALIJANSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
           },
           {
             "content": "Main Event Highlights: Ep. 1",
@@ -2682,6 +2703,13 @@
             "content": "Barcelona - Baskonia",
             "time": "12:00",
             "category": "ŠPANSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Philadelphia - Atlanta",
+            "time": "16:00",
+            "category": "NBA",
             "sport": "Košarka",
             "description": "snimak"
           },
@@ -3660,6 +3688,284 @@
             "category": "WTA 500 - Abu Dhabi",
             "sport": "Tenis",
             "description": "snimak"
+          },
+          {
+            "content": "Polufinale 1",
+            "time": "08:00",
+            "category": "WTA 1000 - Doha",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Polufinale 2",
+            "time": "10:00",
+            "category": "WTA 1000 - Doha",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale singl",
+            "time": "12:00",
+            "category": "WTA 1000 - Doha",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Polufinale 1",
+            "time": "14:00",
+            "category": "ATP 500 - Doha",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Polufinale 2",
+            "time": "16:00",
+            "category": "ATP 500 - Doha",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale",
+            "time": "18:00",
+            "category": "ATP 500 - Doha",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale",
+            "time": "19:30",
+            "category": "ATP 500 - Acapulco",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Kostović - Sabalenka",
+            "time": "21:30",
+            "category": "WIMBLEDON",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Wu - Đoković",
+            "time": "23:30",
+            "category": "WIMBLEDON",
+            "sport": "Tenis",
+            "description": "snimak"
+          }
+        ]
+      },
+      "2027-01-03": {
+        "emisije": [
+          {
+            "content": "Finale",
+            "time": "03:00",
+            "category": "ATP 250 - Bastad",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale",
+            "time": "05:00",
+            "category": "ATP 250 - Umag",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale",
+            "time": "07:00",
+            "category": "ATP 250 - Gstaad",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale",
+            "time": "09:00",
+            "category": "ATP 250 - Los Cabos",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale",
+            "time": "11:00",
+            "category": "ATP 250 - Kitzbuhel",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Shelton - Fils, Dan 1",
+            "time": "13:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Zverev - Jodar, Dan 1",
+            "time": "15:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Alcaraz - Tiafoe, dan 2",
+            "time": "17:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Medvedev - Cobolli, dan 2",
+            "time": "19:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Fils - Jodar, dan 3",
+            "time": "21:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Zverev - Shelton, dan 3",
+            "time": "23:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          }
+        ]
+      },
+      "2027-01-04": {
+        "emisije": [
+          {
+            "content": "Alcaraz - Medvedev, dan 4",
+            "time": "02:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Cobolli - Tiafoe, dan 4",
+            "time": "04:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Shelton - Jodar, dan 5",
+            "time": "06:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Zverev - Fils, dan 5",
+            "time": "08:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Alcaraz - Cobolli, Dan 6",
+            "time": "10:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Zverev - Medvedev, Dan 6",
+            "time": "12:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Alcaraz - Shelton, Polufinale 1",
+            "time": "14:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Zverev - Medvedev, Polufinale 2",
+            "time": "16:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Zverev - Alcaraz, Finale",
+            "time": "19:00",
+            "category": "ATP Finals - Turin",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Svitolina - Andreeva, Finale",
+            "time": "22:00",
+            "category": "WTA Finals - Indian Wells",
+            "sport": "Tenis",
+            "description": "snimak"
+          }
+        ]
+      },
+      "2027-01-05": {
+        "emisije": [
+          {
+            "content": "Finale",
+            "time": "00:00",
+            "category": "ATP 250 - Brisbane",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Prepodnevna sesija, dan 1",
+            "time": "02:00",
+            "category": "ATP/WTA",
+            "sport": "Tenis",
+            "description": "uzivo"
+          },
+          {
+            "content": "ATP Tour: Pregled nedelje ep. 1",
+            "time": "08:00",
+            "category": "ATP",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "ATP Tour: Pregled nedelje ep. 2",
+            "time": "08:30",
+            "category": "ATP",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "ATP Tour: Pregled nedelje ep. 3",
+            "time": "09:00",
+            "category": "ATP",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Popodnevna sesija, dan 1",
+            "time": "09:30",
+            "category": "ATP/WTA",
+            "sport": "Tenis",
+            "description": "uzivo"
+          },
+          {
+            "content": "Prepodnevna sesija, dan 1",
+            "time": "13:30",
+            "category": "ATP/WTA",
+            "sport": "Tenis",
+            "description": "snimak"
+          },
+          {
+            "content": "Popodnevna sesija, dan 1",
+            "time": "19:30",
+            "category": "ATP/WTA",
+            "sport": "Tenis",
+            "description": "snimak"
           }
         ]
       }
@@ -3895,7 +4201,7 @@
             "description": "snimak"
           },
           {
-            "content": "Klasici Premijer Lige: Everton - Manchester City 2013/14",
+            "content": "Klasici Premijer Lige: Manchester City - Tottenham Hotspur 2013/14",
             "time": "10:00",
             "category": "ENGLESKA LIGA",
             "sport": "Fudbal",
@@ -3937,7 +4243,7 @@
             "description": "snimak"
           },
           {
-            "content": "Oni žive za fudbal ep. 260 - FK Sušica 1929, drugi deo",
+            "content": "Oni žive za fudbal ep. 261 - FK Sušica 1929, drugi deo",
             "time": "20:30",
             "category": "",
             "sport": "Fudbal",
@@ -4141,7 +4447,7 @@
             "description": "uzivo"
           },
           {
-            "content": "Oni žive za fudbal ep. 260 - FK Sušica 1929, drugi deo",
+            "content": "Oni žive za fudbal ep. 261 - FK Sušica 1929, drugi deo",
             "time": "18:00",
             "category": "",
             "sport": "Fudbal",
@@ -4380,7 +4686,7 @@
             "description": "snimak"
           },
           {
-            "content": "Oni žive za fudbal ep. 260 - FK Sušica 1929, drugi deo",
+            "content": "Oni žive za fudbal ep. 261 - FK Sušica 1929, drugi deo",
             "time": "23:00",
             "category": "",
             "sport": "Fudbal",
@@ -4968,7 +5274,7 @@
             "description": "snimak"
           },
           {
-            "content": "Oni žive za fudbal ep. 260 - FK Sušica 1929, drugi deo",
+            "content": "Oni žive za fudbal ep. 261 - FK Sušica 1929, drugi deo",
             "time": "23:30",
             "category": "",
             "sport": "Fudbal",
@@ -6021,15 +6327,8 @@
             "description": "snimak"
           },
           {
-            "content": "Pregled dana 09.09.",
-            "time": "12:00",
-            "category": "UEFA LIGA ŠAMPIONA",
-            "sport": "Fudbal",
-            "description": "snimak"
-          },
-          {
             "content": "PSG - Arsenal",
-            "time": "13:00",
+            "time": "12:00",
             "category": "UEFA LIGA ŠAMPIONA",
             "sport": "Fudbal",
             "description": "snimak"
@@ -6137,7 +6436,7 @@
             "description": "snimak"
           },
           {
-            "content": "Borac - Riga",
+            "content": "Borac - Atalanta",
             "time": "18:30",
             "category": "UEFA LIGA KONFERENCIJA",
             "sport": "Fudbal",
@@ -6910,17 +7209,185 @@
             "category": "TURSKA LIGA",
             "sport": "Košarka",
             "description": "snimak"
+          },
+          {
+            "content": "Real Madrid - Dubai",
+            "time": "06:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Bayern - Besiktas",
+            "time": "08:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 15. kola",
+            "time": "10:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Turk Telekom - Bahcesehir",
+            "time": "11:00",
+            "category": "TURSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Real Madrid - Tenerife",
+            "time": "13:00",
+            "category": "ŠPANSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Partizan - Zalgiris",
+            "time": "15:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 19. kola",
+            "time": "17:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Uralmash - Zenit",
+            "time": "18:00",
+            "category": "VTB LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Chalon - Asvel",
+            "time": "20:00",
+            "category": "FRANCUSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Unicaja - Bilbao",
+            "time": "22:00",
+            "category": "ŠPANSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
           }
         ]
       },
       "2027-01-05": {
         "emisije": [
           {
+            "content": "Erokspor - Denizli",
+            "time": "00:00",
+            "category": "TURSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Utsunomiya, polufinala i finale",
+            "time": "02:00",
+            "category": "FIBA 3x3 World Tour",
+            "sport": "Basket 3x3",
+            "description": "snimak"
+          },
+          {
+            "content": "Čengdu, polufinala i finale",
+            "time": "03:30",
+            "category": "FIBA 3x3 World Tour",
+            "sport": "Basket 3x3",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale Ž: Australija - SAD",
+            "time": "05:00",
+            "category": "FIBA 3X3 World Cup",
+            "sport": "Basket 3x3",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale: Letonija - Nemačka",
+            "time": "05:30",
+            "category": "FIBA 3X3 World Cup",
+            "sport": "Basket 3x3",
+            "description": "snimak"
+          },
+          {
+            "content": "Fenerbahce - Panathinaikos",
+            "time": "06:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Virtus Bologna - Milano",
+            "time": "08:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 16. kola",
+            "time": "10:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Fenerbahce - Galatasaray",
+            "time": "11:00",
+            "category": "TURSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Obradoiro - Valencia",
+            "time": "13:00",
+            "category": "ŠPANSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Niš - Borac",
+            "time": "15:00",
+            "category": "KLS",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 20. kola",
+            "time": "17:00",
+            "category": "EVROLIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Uralmash - Zenit",
+            "time": "18:00",
+            "category": "VTB LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
             "content": "Le Mans - Riga",
             "time": "20:00",
             "category": "EVROKUP",
             "sport": "Košarka",
             "description": "uzivo"
+          },
+          {
+            "content": "Valencia - Real Madrid",
+            "time": "22:00",
+            "category": "ŠPANSKA LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
           }
         ]
       }
@@ -7184,15 +7651,22 @@
             "description": "snimak"
           },
           {
+            "content": "Dokumentarni film: Katrine Lunde",
+            "time": "10:15",
+            "category": "",
+            "sport": "Rukomet",
+            "description": "snimak"
+          },
+          {
             "content": "Grand Prix Final: Plesni parovi - Rhythm Dance",
-            "time": "10:30",
+            "time": "11:30",
             "category": "ISU GRAND PRIX",
             "sport": "Klizanje",
             "description": "snimak"
           },
           {
             "content": "Grand Prix Final: Plesni parovi - slobodni program",
-            "time": "12:00",
+            "time": "12:30",
             "category": "ISU GRAND PRIX",
             "sport": "Klizanje",
             "description": "snimak"
@@ -7469,16 +7943,79 @@
             "description": "snimak"
           },
           {
+            "content": "Finale",
+            "time": "10:15",
+            "category": "SPENGLER CUP",
+            "sport": "Hokej",
+            "description": "snimak"
+          },
+          {
+            "content": "Vakifbank - Goztepe",
+            "time": "13:00",
+            "category": "TURSKA LIGA Ž",
+            "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
+            "content": "Finale, dan 20",
+            "time": "15:00",
+            "category": "SVETSKO PRVENSTVO",
+            "sport": "Pikado",
+            "description": "snimak"
+          },
+          {
             "content": "Kiel - Gummersbach",
             "time": "17:00",
             "category": "BUNDESLIGA",
             "sport": "Rukomet",
+            "description": "snimak"
+          },
+          {
+            "content": "Grand Prix Final: Plesni parovi - Rhythm Dance",
+            "time": "19:00",
+            "category": "ISU GRAND PRIX",
+            "sport": "Klizanje",
+            "description": "snimak"
+          },
+          {
+            "content": "Grand Prix Final: Plesni parovi - slobodni program",
+            "time": "20:00",
+            "category": "ISU GRAND PRIX",
+            "sport": "Klizanje",
+            "description": "snimak"
+          },
+          {
+            "content": "Grand Prix Final: Parovi - slobodni program",
+            "time": "21:00",
+            "category": "ISU GRAND PRIX",
+            "sport": "Klizanje",
+            "description": "snimak"
+          },
+          {
+            "content": "Nilufer - Galatasaray",
+            "time": "22:30",
+            "category": "TURSKA LIGA Ž",
+            "sport": "Odbojka",
             "description": "snimak"
           }
         ]
       },
       "2027-01-05": {
         "emisije": [
+          {
+            "content": "Flensburg - Granollers",
+            "time": "02:00",
+            "category": "EHF LIGA EVROPE",
+            "sport": "Rukomet",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled 1. kola",
+            "time": "03:30",
+            "category": "EHF LIGA EVROPE",
+            "sport": "Rukomet",
+            "description": "snimak"
+          },
           {
             "content": "Sjamen",
             "time": "04:00",
@@ -7515,10 +8052,38 @@
             "description": "snimak"
           },
           {
+            "content": "Četvrtfinala, dan 18, večernja sesija",
+            "time": "10:15",
+            "category": "SVETSKO PRVENSTVO",
+            "sport": "Pikado",
+            "description": "snimak"
+          },
+          {
+            "content": "Nilufer - Galatasaray",
+            "time": "15:00",
+            "category": "TURSKA LIGA Ž",
+            "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
             "content": "Kiel - RNL",
-            "time": "16:30",
+            "time": "17:00",
             "category": "BUNDESLIGA",
             "sport": "Rukomet",
+            "description": "snimak"
+          },
+          {
+            "content": "BMW Australian PGA Championship, pregled",
+            "time": "19:00",
+            "category": "DP WORLD TOUR",
+            "sport": "Golf",
+            "description": "snimak"
+          },
+          {
+            "content": "Sports Unlimited E52",
+            "time": "19:30",
+            "category": "",
+            "sport": "Moto Sport",
             "description": "snimak"
           },
           {
@@ -7527,6 +8092,13 @@
             "category": "EVROKUP",
             "sport": "Košarka",
             "description": "uzivo"
+          },
+          {
+            "content": "Vakifbank - Goztepe",
+            "time": "22:30",
+            "category": "TURSKA LIGA Ž",
+            "sport": "Odbojka",
+            "description": "snimak"
           }
         ]
       }
@@ -7991,10 +8563,45 @@
             "description": "snimak"
           },
           {
+            "content": "Igokea - Parma",
+            "time": "08:00",
+            "category": "VTB KUP",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Lokomotiv - Zenit-Kazan",
+            "time": "10:00",
+            "category": "RUSKA LIGA",
+            "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
             "content": "Krasnodar - Zenit",
             "time": "13:00",
             "category": "RUSKA LIGA",
             "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Dinamo-LO - Belogorie",
+            "time": "15:00",
+            "category": "RUSKA LIGA",
+            "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
+            "content": "CSKA - Baltika",
+            "time": "18:00",
+            "category": "RUSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Lokomotiv - Samara",
+            "time": "20:00",
+            "category": "VTB LIGA",
+            "sport": "Košarka",
             "description": "snimak"
           },
           {
@@ -8016,6 +8623,27 @@
             "description": "snimak"
           },
           {
+            "content": "CSKA - Baltika",
+            "time": "01:00",
+            "category": "RUSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Oni žive za fudbal ep. 247 - FK Trgovački, prvi deo",
+            "time": "03:00",
+            "category": "",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Oni žive za fudbal ep. 248 - FK Trgovački, drugi deo",
+            "time": "03:30",
+            "category": "",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
             "content": "CSKA - Lokomotiv",
             "time": "04:00",
             "category": "VTB LIGA",
@@ -8030,8 +8658,36 @@
             "description": "snimak"
           },
           {
+            "content": "CSKA - Igokea",
+            "time": "08:00",
+            "category": "VTB KUP",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Uralmash - Zenit",
+            "time": "10:00",
+            "category": "VTB LIGA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
             "content": "Krylya Sovetov - Zenit",
             "time": "13:00",
+            "category": "RUSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Leningradka - Uralochka",
+            "time": "15:00",
+            "category": "RUSKA LIGA (Ž)",
+            "sport": "Odbojka",
+            "description": "snimak"
+          },
+          {
+            "content": "CSKA - Lokomotiv",
+            "time": "18:00",
             "category": "RUSKA LIGA",
             "sport": "Fudbal",
             "description": "snimak"
@@ -8042,6 +8698,13 @@
             "category": "FIBA LIGA ŠAMPIONA",
             "sport": "Košarka",
             "description": "uzivo"
+          },
+          {
+            "content": "Rubin - Krasnodar",
+            "time": "23:00",
+            "category": "RUSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
           }
         ]
       }
@@ -8546,17 +9209,185 @@
             "category": "NFL",
             "sport": "Američki fudbal",
             "description": "snimak"
+          },
+          {
+            "content": "Boston - Cleveland",
+            "time": "06:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Denver - Minnesota",
+            "time": "08:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Pittsburgh Penguins - Edmonton Oilers",
+            "time": "10:00",
+            "category": "NHL",
+            "sport": "Hokej",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled nedelje: Week 16",
+            "time": "12:00",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Cincinnati Bengals - Baltimore Ravens",
+            "time": "13:30",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Oklahoma - Miami",
+            "time": "16:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "NBA Action",
+            "time": "18:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Denver - Detroit",
+            "time": "18:30",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "NBA Daily",
+            "time": "20:30",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "NFL Extra ep. 16",
+            "time": "20:45",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Carolina Panthers - Seattle Seahwaks",
+            "time": "21:00",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Phoenix - Philadelphia",
+            "time": "23:30",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
           }
         ]
       },
       "2027-01-05": {
         "emisije": [
           {
+            "content": "Montreal Canadiens - Columbus Blue Jackets",
+            "time": "01:30",
+            "category": "NHL",
+            "sport": "Hokej",
+            "description": "snimak"
+          },
+          {
+            "content": "Dallas Cowboys - Tampa Bay Buccaneers",
+            "time": "03:30",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Denver - Minnesota",
+            "time": "06:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Detroit - Orlando",
+            "time": "08:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Montreal Canadiens - Columbus Blue Jackets",
+            "time": "10:00",
+            "category": "NHL",
+            "sport": "Hokej",
+            "description": "snimak"
+          },
+          {
+            "content": "Pregled nedelje: Week 17",
+            "time": "12:00",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Jacksonville Jaguars - Washington Commanders",
+            "time": "13:30",
+            "category": "NFL",
+            "sport": "Američki fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Denver - New York",
+            "time": "16:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "NBA Daily",
+            "time": "18:00",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Philadelphia - Atlanta",
+            "time": "18:30",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "NBA Action",
+            "time": "20:30",
+            "category": "NBA",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
             "content": "Montpellier - Perugia",
             "time": "21:00",
             "category": "LIGA ŠAMPIONA",
             "sport": "Odbojka",
             "description": "uzivo"
+          },
+          {
+            "content": "Winter Classic: Utah Mammoth - Colorado Avalanche",
+            "time": "23:00",
+            "category": "NHL",
+            "sport": "Hokej",
+            "description": "snimak"
           }
         ]
       }
@@ -9033,7 +9864,7 @@
           },
           {
             "content": "Virtus Zagreb - Primorje",
-            "time": "13:00",
+            "time": "15:00",
             "category": "ABA2 LIGA",
             "sport": "Košarka",
             "description": "uzivo"
@@ -9158,6 +9989,20 @@
       "2027-01-04": {
         "emisije": [
           {
+            "content": "Ruma - Mladost NP",
+            "time": "10:00",
+            "category": "SUPERLIGA SRBIJE Ž",
+            "sport": "Rukomet",
+            "description": "snimak"
+          },
+          {
+            "content": "Partizan - Crvena zvezda",
+            "time": "15:00",
+            "category": "SUPERLIGA SRBIJE Ž",
+            "sport": "Rukomet",
+            "description": "snimak"
+          },
+          {
             "content": "Niš - Borac",
             "time": "18:00",
             "category": "KLS",
@@ -9168,6 +10013,27 @@
       },
       "2027-01-05": {
         "emisije": [
+          {
+            "content": "Vojvodina - Crvena zvezda",
+            "time": "04:00",
+            "category": "SUPERLIGA Ž",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
+            "content": "Temerin - Napredak-12",
+            "time": "10:00",
+            "category": "SUPERLIGA SRBIJE Ž",
+            "sport": "Rukomet",
+            "description": "snimak"
+          },
+          {
+            "content": "Niš - Borac",
+            "time": "12:00",
+            "category": "KLS",
+            "sport": "Košarka",
+            "description": "snimak"
+          },
           {
             "content": "Šenčur - Vojvodina",
             "time": "18:00",
@@ -9939,6 +10805,62 @@
             "description": "snimak"
           },
           {
+            "content": "Made In Basque Country S01E01: Bizkaia: The making of Mundaka",
+            "time": "12:30",
+            "category": "",
+            "sport": "Surf",
+            "description": "snimak"
+          },
+          {
+            "content": "Melburn: Trka",
+            "time": "12:45",
+            "category": "FORMULA 3",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Melburn: Trka",
+            "time": "14:00",
+            "category": "FORMULA 2",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Australija: Trka",
+            "time": "15:30",
+            "category": "FORMULA 1",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Sasha DiGuilian - No Days Off S01E01: Greece",
+            "time": "17:45",
+            "category": "Slobodno penjanje",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Španija: Sprint",
+            "time": "18:00",
+            "category": "MOTO GP",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Španija: Trka",
+            "time": "19:00",
+            "category": "MOTO 3",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Španija: Trka",
+            "time": "20:15",
+            "category": "MOTO 2",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
             "content": "Španija: Trka",
             "time": "21:30",
             "category": "MOTO GP",
@@ -9949,6 +10871,160 @@
       },
       "2027-01-05": {
         "emisije": [
+          {
+            "content": "Echopark",
+            "time": "00:00",
+            "category": "NASCAR CUP SERIES",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S01E01: Marko Grilc vs Ethan Morgan",
+            "time": "03:45",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S01E02: Katie Ormerod vs Anna Gassern",
+            "time": "03:50",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S01E03: Sebbe De Buck vs Rowan Coultas",
+            "time": "03:55",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S01E04: Cheryl Maas vs Sarka Pancochova",
+            "time": "04:00",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S01E05: Steve Gruber vs Werni Stock",
+            "time": "04:05",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S02E01: Judd Henkes vs Grant Giller",
+            "time": "04:10",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S02E02: Maxi Preissinger vs Jamie Nicholls",
+            "time": "04:15",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S02E03: Klaudia Medlová vs Yuka Fujimor",
+            "time": "04:20",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S02E04: Seppe Smits vs Matt McCormick",
+            "time": "04:25",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S02E05:  Lyon Farrell vs Matty Cox vs Marcus Kleveland",
+            "time": "04:30",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E01: Rene Rinnekangas vs Aleksi Partanen",
+            "time": "04:35",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E02: Clemens Millauer vs Grant Giller",
+            "time": "04:40",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E03: Brock Crouch vs Boris Mouton",
+            "time": "04:45",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E04: Queralt Castellet vs Madi Rowlands",
+            "time": "04:50",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E05: Cody Cirillo vs Cassidy 'Queso' DuBois",
+            "time": "04:55",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E06: Ludvig Billtoft vs Måns Hedberg",
+            "time": "05:00",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E07: Murray Buchan vs Nicola Liviero",
+            "time": "05:05",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E08: Daniel Walchhofer vs Dominik Wilfling",
+            "time": "05:10",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E09: Xaver Hoffmann & Guillaume Morisset",
+            "time": "05:15",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Mini Shredits S03E10: Tyler Chorlton & Anton Holland",
+            "time": "05:20",
+            "category": "Snowboarding",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Skate Tales S01E01: Bam Margera",
+            "time": "05:30",
+            "category": "",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
           {
             "content": "Finska - Live Stage 1",
             "time": "06:00",
@@ -9995,6 +11071,48 @@
             "content": "Reli Finska, pregled",
             "time": "12:30",
             "category": "WRC",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Kina: Sprint",
+            "time": "14:30",
+            "category": "FORMULA 1",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Kina: Trka",
+            "time": "15:30",
+            "category": "FORMULA 1",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Sasha DiGuilian - No Days Off S01E02: Dominican Republic",
+            "time": "17:45",
+            "category": "Slobodno penjanje",
+            "sport": "Ekstremni sportovi",
+            "description": "snimak"
+          },
+          {
+            "content": "Francuska: Sprint",
+            "time": "18:30",
+            "category": "MOTO GP",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Francuska: Trka",
+            "time": "19:15",
+            "category": "MOTO 3",
+            "sport": "Moto Sport",
+            "description": "snimak"
+          },
+          {
+            "content": "Francuska: Trka",
+            "time": "20:15",
+            "category": "MOTO 2",
             "sport": "Moto Sport",
             "description": "snimak"
           },
@@ -10054,6 +11172,13 @@
       "2027-01-04": {
         "emisije": [
           {
+            "content": "Real Madrid - Getafe",
+            "time": "10:00",
+            "category": "ŠPANSKA LIGA",
+            "sport": "Fudbal",
+            "description": "snimak"
+          },
+          {
             "content": "Rangers - Celtic",
             "time": "12:30",
             "category": "ŠKOTSKA LIGA",
@@ -10069,6 +11194,13 @@
             "time": "00:00",
             "category": "TURSKA LIGA",
             "sport": "Košarka",
+            "description": "snimak"
+          },
+          {
+            "content": "Rayo Vallecano - Atletico Madrid",
+            "time": "10:00",
+            "category": "ŠPANSKA LIGA",
+            "sport": "Fudbal",
             "description": "snimak"
           },
           {
