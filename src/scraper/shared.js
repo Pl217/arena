@@ -56,7 +56,13 @@ export const jsonToCsv = (data, fields) => {
   return [header, ...rows].join('\n');
 };
 
-const ignoreTeams = ['Plan igre', 'Pregled kola', 'Studio', 'Rukometna arena'];
+const ignoreTeams = [
+  'Plan igre',
+  'Pregled kola',
+  'Studio',
+  'Rukometna arena',
+  'Arena rukomet specijal',
+];
 const ignoreLeagues = [
   'MOZZART BET SUPERLIGA',
   'MOZZARTBET SUPERLIGA',
