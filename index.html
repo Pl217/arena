@@ -157,6 +157,31 @@ body {
   padding: 0 1rem 1rem;
 }
 
+.drawer-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 0.5rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* The text stays small; the padding gives a finger-sized (44px) tap area. */
+.drawer-footer button {
+  background: none;
+  border: none;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.5rem;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.drawer-footer button:hover {
+  text-decoration: underline;
+}
+
 .drawer-overlay {
   position: fixed;
   top: 0;
@@ -623,33 +648,43 @@ body {
     currentDate = dateList[0];
   }
 
-  let savedFilters = JSON.parse(localStorage.getItem('tvFilters')) ?? {};
+  // Match stored sport and league names to the current ones case-insensitively.
+  // Stored data can come from an imported file, so names like "__proto__" or
+  // "constructor" must stay plain keys: build prototype-less objects and only
+  // look at own properties.
+  const migrateFilters = (stored) => {
+    const migratedFilters = Object.create(null);
+    for (const sport in stored) {
+      const sportLower = sport.toLowerCase();
+      const migratedSportKey =
+        Object.keys(filters).find((k) => k.toLowerCase() === sportLower) ||
+        sport;
+      if (!migratedFilters[migratedSportKey]) {
+        migratedFilters[migratedSportKey] = {
+          all: stored[sport].all,
+          leagues: Object.create(null),
+        };
+      } else {
+        migratedFilters[migratedSportKey].all =
+          migratedFilters[migratedSportKey].all || stored[sport].all;
+      }
+      const knownLeagues = Object.hasOwn(filters, migratedSportKey)
+        ? filters[migratedSportKey]
+        : [];
+      for (const league in stored[sport].leagues) {
+        const leagueLower = league.toLowerCase();
+        const migratedLeagueKey =
+          knownLeagues.find((k) => k.toLowerCase() === leagueLower) || league;
+        migratedFilters[migratedSportKey].leagues[migratedLeagueKey] =
+          stored[sport].leagues[league];
+      }
+    }
+    return migratedFilters;
+  };
 
-  const migratedFilters = {};
-  for (const sport in savedFilters) {
-    const sportLower = sport.toLowerCase();
-    const migratedSportKey =
-      Object.keys(filters).find((k) => k.toLowerCase() === sportLower) || sport;
-    if (!migratedFilters[migratedSportKey]) {
-      migratedFilters[migratedSportKey] = {
-        all: savedFilters[sport].all,
-        leagues: {},
-      };
-    } else {
-      migratedFilters[migratedSportKey].all =
-        migratedFilters[migratedSportKey].all || savedFilters[sport].all;
-    }
-    for (const league in savedFilters[sport].leagues) {
-      const leagueLower = league.toLowerCase();
-      const migratedLeagueKey =
-        (filters[migratedSportKey] || []).find(
-          (k) => k.toLowerCase() === leagueLower
-        ) || league;
-      migratedFilters[migratedSportKey].leagues[migratedLeagueKey] =
-        savedFilters[sport].leagues[league];
-    }
-  }
-  savedFilters = migratedFilters;
+  let savedFilters = migrateFilters(
+    JSON.parse(localStorage.getItem('tvFilters')) ?? {}
+  );
 
   let savedFavorites = JSON.parse(localStorage.getItem('tvFavorites')) ?? [];
 
@@ -765,29 +800,118 @@ body {
     renderTimeline();
   };
 
-  for (const sport in filters) {
-    if (!savedFilters[sport]) {
-      savedFilters[sport] = { all: true, leagues: {} };
-      for (const league of filters[sport]) {
-        savedFilters[sport].leagues[league] = true;
-      }
-    } else {
-      const existingVals = Object.values(savedFilters[sport].leagues);
-      const anyOn =
-        existingVals.length > 0
-          ? existingVals.some((v) => v)
-          : savedFilters[sport].all;
+  // Give sports and leagues that are not in the saved filters a value.
+  const fillMissingFilters = () => {
+    for (const sport in filters) {
+      if (!savedFilters[sport]) {
+        savedFilters[sport] = { all: true, leagues: {} };
+        for (const league of filters[sport]) {
+          savedFilters[sport].leagues[league] = true;
+        }
+      } else {
+        const existingVals = Object.values(savedFilters[sport].leagues);
+        const anyOn =
+          existingVals.length > 0
+            ? existingVals.some((v) => v)
+            : savedFilters[sport].all;
 
-      for (const league of filters[sport]) {
-        if (savedFilters[sport].leagues[league] === undefined) {
-          savedFilters[sport].leagues[league] = anyOn;
+        for (const league of filters[sport]) {
+          if (savedFilters[sport].leagues[league] === undefined) {
+            savedFilters[sport].leagues[league] = anyOn;
+          }
         }
       }
     }
-  }
+  };
+  fillMissingFilters();
 
   const saveFilters = () => {
     localStorage.setItem('tvFilters', JSON.stringify(savedFilters));
+  };
+
+  const currentSportsLower = Object.keys(filters).map((s) => s.toLowerCase());
+
+  // Well-formed, and names at least one current sport: an empty or unrelated
+  // file would otherwise just reset every filter to its default.
+  const isValidFilters = (value) =>
+    typeof value === 'object' &&
+    value !== null &&
+    !Array.isArray(value) &&
+    Object.keys(value).some((s) =>
+      currentSportsLower.includes(s.toLowerCase())
+    ) &&
+    Object.values(value).every(
+      (sport) =>
+        typeof sport === 'object' &&
+        sport !== null &&
+        typeof sport.all === 'boolean' &&
+        typeof sport.leagues === 'object' &&
+        sport.leagues !== null &&
+        !Array.isArray(sport.leagues) &&
+        Object.values(sport.leagues).every((v) => typeof v === 'boolean')
+    );
+
+  const downloadFile = (file) => {
+    const url = URL.createObjectURL(file);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = file.name;
+    link.click();
+    // Some browsers (Safari) fetch the URL after click() returns, so revoking
+    // it right away can cancel the download.
+    setTimeout(() => URL.revokeObjectURL(url), 60_000);
+  };
+
+  const isInstalledApp = () =>
+    window.matchMedia('(display-mode: standalone)').matches ||
+    navigator.standalone === true;
+
+  const exportFilters = async () => {
+    const json = JSON.stringify({ tvFilters: savedFilters }, null, 2);
+    const file = new File([json], `arena-filteri-${todayStr}.json`, {
+      type: 'application/json',
+    });
+    // An app added to the iOS home screen can't download a blob (it opens a
+    // preview with no way back), so use the share sheet there instead.
+    if (isInstalledApp() && navigator.canShare?.({ files: [file] })) {
+      try {
+        await navigator.share({ files: [file] });
+        return;
+      } catch (e) {
+        if (e.name === 'AbortError') {
+          return;
+        }
+      }
+    }
+    downloadFile(file);
+  };
+
+  const importFilters = async (file) => {
+    let imported;
+    try {
+      imported = JSON.parse(await file.text())?.tvFilters;
+    } catch {
+      imported = null;
+    }
+    if (!isValidFilters(imported)) {
+      alert('Fajl ne sadrži ispravne filtere.');
+      return;
+    }
+    if (!confirm('Zameniti trenutne filtere filterima iz fajla?')) {
+      return;
+    }
+    const previousFilters = savedFilters;
+    try {
+      savedFilters = migrateFilters(imported);
+      fillMissingFilters();
+      saveFilters();
+    } catch {
+      savedFilters = previousFilters;
+      alert('Uvoz filtera nije uspeo.');
+      return;
+    }
+    renderFilters();
+    renderTimeline();
   };
 
   // The initial theme is picked by the inline script in <head>.
@@ -875,6 +999,12 @@ body {
           <button id="filter-none">Ništa</button>
         </div>
         <div class="drawer-content" id="filter-list"></div>
+        <div class="drawer-footer">
+          <button id="filter-export" type="button">Izvezi</button>
+          ·
+          <button id="filter-import" type="button">Uvezi</button>
+          <input id="filter-import-file" type="file" accept=".json,application/json" hidden>
+        </div>
       </div>
       <div id="drawer-overlay" class="drawer-overlay"></div>
 
@@ -1029,6 +1159,23 @@ body {
       saveFilters();
       renderFilters();
       renderTimeline();
+    });
+
+    document
+      .getElementById('filter-export')
+      .addEventListener('click', exportFilters);
+
+    const importInput = document.getElementById('filter-import-file');
+    document
+      .getElementById('filter-import')
+      .addEventListener('click', () => importInput.click());
+    importInput.addEventListener('change', async () => {
+      const file = importInput.files[0];
+      // Clear it so picking the same file again still fires "change".
+      importInput.value = '';
+      if (file) {
+        await importFilters(file);
+      }
     });
 
     renderFilters();
