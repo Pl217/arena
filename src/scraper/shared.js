@@ -81,6 +81,14 @@ const ignoreLeagues = [
 ];
 const ignoreSports = new Set();
 
+// Text fields of a show that may carry stray spaces from the source,
+// e.g. "Q FIBA EP " or "Milwaukee Brewers -  Tampa Bay Rays".
+const textFields = ['content', 'category', 'sport', 'description'];
+
+// Trims and collapses runs of whitespace so exact matching against the
+// ignore lists, and the saved JSON/CSV, don't depend on source spacing.
+const normalizeSpaces = (value) => value.replaceAll(/\s+/g, ' ').trim();
+
 export const scrapeAndProcess = async () => {
   const url = 'https://www.tvarenasport.com/tv-scheme';
   let data;
@@ -160,6 +168,13 @@ export const scrapeAndProcess = async () => {
 
       // Process each show
       for (const show of shows) {
+        // Edit values in place so the saved JSON keeps the source field order.
+        for (const field of textFields) {
+          if (typeof show[field] === 'string') {
+            show[field] = normalizeSpaces(show[field]);
+          }
+        }
+
         const desc = show.description?.toLowerCase() ?? '';
         const isLive = desc === 'uzivo' || desc === 'uživo';
         const isReplay = desc === 'snimak';
