@@ -152,7 +152,6 @@ body {
   padding: 0 0.5rem;
   font-size: 0.75rem;
   color: var(--text-muted);
-  opacity: 0.6;
 }
 
 /* The text stays small; the padding gives a finger-sized (44px) tap area. */
