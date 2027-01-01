@@ -73,8 +73,11 @@
   }
 
   // Match stored sport and league names to the current ones case-insensitively.
+  // Stored data can come from an imported file, so names like "__proto__" or
+  // "constructor" must stay plain keys: build prototype-less objects and only
+  // look at own properties.
   const migrateFilters = (stored) => {
-    const migratedFilters = {};
+    const migratedFilters = Object.create(null);
     for (const sport in stored) {
       const sportLower = sport.toLowerCase();
       const migratedSportKey =
@@ -83,18 +86,19 @@
       if (!migratedFilters[migratedSportKey]) {
         migratedFilters[migratedSportKey] = {
           all: stored[sport].all,
-          leagues: {},
+          leagues: Object.create(null),
         };
       } else {
         migratedFilters[migratedSportKey].all =
           migratedFilters[migratedSportKey].all || stored[sport].all;
       }
+      const knownLeagues = Object.hasOwn(filters, migratedSportKey)
+        ? filters[migratedSportKey]
+        : [];
       for (const league in stored[sport].leagues) {
         const leagueLower = league.toLowerCase();
         const migratedLeagueKey =
-          (filters[migratedSportKey] || []).find(
-            (k) => k.toLowerCase() === leagueLower
-          ) || league;
+          knownLeagues.find((k) => k.toLowerCase() === leagueLower) || league;
         migratedFilters[migratedSportKey].leagues[migratedLeagueKey] =
           stored[sport].leagues[league];
       }
@@ -249,10 +253,17 @@
     localStorage.setItem('tvFilters', JSON.stringify(savedFilters));
   };
 
+  const currentSportsLower = Object.keys(filters).map((s) => s.toLowerCase());
+
+  // Well-formed, and names at least one current sport: an empty or unrelated
+  // file would otherwise just reset every filter to its default.
   const isValidFilters = (value) =>
     typeof value === 'object' &&
     value !== null &&
     !Array.isArray(value) &&
+    Object.keys(value).some((s) =>
+      currentSportsLower.includes(s.toLowerCase())
+    ) &&
     Object.values(value).every(
       (sport) =>
         typeof sport === 'object' &&
@@ -290,9 +301,16 @@
     if (!confirm('Zameniti trenutne filtere filterima iz fajla?')) {
       return;
     }
-    savedFilters = migrateFilters(imported);
-    fillMissingFilters();
-    saveFilters();
+    const previousFilters = savedFilters;
+    try {
+      savedFilters = migrateFilters(imported);
+      fillMissingFilters();
+      saveFilters();
+    } catch {
+      savedFilters = previousFilters;
+      alert('Uvoz filtera nije uspeo.');
+      return;
+    }
     renderFilters();
     renderTimeline();
   };
