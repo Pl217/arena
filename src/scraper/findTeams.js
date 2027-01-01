@@ -132,9 +132,14 @@ if (searchTeams.length === 1) {
 }
 
 try {
-  const { allMatches } = await scrapeAndProcess(
-    'https://www.tvarenasport.com/tv-scheme'
-  );
+  const scrapedData = await scrapeAndProcess();
+  // scrapeAndProcess has already logged why; it returns null on a failed
+  // request or unparsable page.
+  if (!scrapedData) {
+    console.error('Could not load the TV schedule, so no search was run.');
+    process.exit(1);
+  }
+  const { allMatches } = scrapedData;
   const matches = searchTeamMatches(allMatches, searchTeams);
 
   if (matches.length === 0) {
