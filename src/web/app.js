@@ -72,33 +72,39 @@
     currentDate = dateList[0];
   }
 
-  let savedFilters = JSON.parse(localStorage.getItem('tvFilters')) ?? {};
+  // Match stored sport and league names to the current ones case-insensitively.
+  const migrateFilters = (stored) => {
+    const migratedFilters = {};
+    for (const sport in stored) {
+      const sportLower = sport.toLowerCase();
+      const migratedSportKey =
+        Object.keys(filters).find((k) => k.toLowerCase() === sportLower) ||
+        sport;
+      if (!migratedFilters[migratedSportKey]) {
+        migratedFilters[migratedSportKey] = {
+          all: stored[sport].all,
+          leagues: {},
+        };
+      } else {
+        migratedFilters[migratedSportKey].all =
+          migratedFilters[migratedSportKey].all || stored[sport].all;
+      }
+      for (const league in stored[sport].leagues) {
+        const leagueLower = league.toLowerCase();
+        const migratedLeagueKey =
+          (filters[migratedSportKey] || []).find(
+            (k) => k.toLowerCase() === leagueLower
+          ) || league;
+        migratedFilters[migratedSportKey].leagues[migratedLeagueKey] =
+          stored[sport].leagues[league];
+      }
+    }
+    return migratedFilters;
+  };
 
-  const migratedFilters = {};
-  for (const sport in savedFilters) {
-    const sportLower = sport.toLowerCase();
-    const migratedSportKey =
-      Object.keys(filters).find((k) => k.toLowerCase() === sportLower) || sport;
-    if (!migratedFilters[migratedSportKey]) {
-      migratedFilters[migratedSportKey] = {
-        all: savedFilters[sport].all,
-        leagues: {},
-      };
-    } else {
-      migratedFilters[migratedSportKey].all =
-        migratedFilters[migratedSportKey].all || savedFilters[sport].all;
-    }
-    for (const league in savedFilters[sport].leagues) {
-      const leagueLower = league.toLowerCase();
-      const migratedLeagueKey =
-        (filters[migratedSportKey] || []).find(
-          (k) => k.toLowerCase() === leagueLower
-        ) || league;
-      migratedFilters[migratedSportKey].leagues[migratedLeagueKey] =
-        savedFilters[sport].leagues[league];
-    }
-  }
-  savedFilters = migratedFilters;
+  let savedFilters = migrateFilters(
+    JSON.parse(localStorage.getItem('tvFilters')) ?? {}
+  );
 
   let savedFavorites = JSON.parse(localStorage.getItem('tvFavorites')) ?? [];
 
@@ -214,26 +220,30 @@
     renderTimeline();
   };
 
-  for (const sport in filters) {
-    if (!savedFilters[sport]) {
-      savedFilters[sport] = { all: true, leagues: {} };
-      for (const league of filters[sport]) {
-        savedFilters[sport].leagues[league] = true;
-      }
-    } else {
-      const existingVals = Object.values(savedFilters[sport].leagues);
-      const anyOn =
-        existingVals.length > 0
-          ? existingVals.some((v) => v)
-          : savedFilters[sport].all;
+  // Give sports and leagues that are not in the saved filters a value.
+  const fillMissingFilters = () => {
+    for (const sport in filters) {
+      if (!savedFilters[sport]) {
+        savedFilters[sport] = { all: true, leagues: {} };
+        for (const league of filters[sport]) {
+          savedFilters[sport].leagues[league] = true;
+        }
+      } else {
+        const existingVals = Object.values(savedFilters[sport].leagues);
+        const anyOn =
+          existingVals.length > 0
+            ? existingVals.some((v) => v)
+            : savedFilters[sport].all;
 
-      for (const league of filters[sport]) {
-        if (savedFilters[sport].leagues[league] === undefined) {
-          savedFilters[sport].leagues[league] = anyOn;
+        for (const league of filters[sport]) {
+          if (savedFilters[sport].leagues[league] === undefined) {
+            savedFilters[sport].leagues[league] = anyOn;
+          }
         }
       }
     }
-  }
+  };
+  fillMissingFilters();
 
   const saveFilters = () => {
     localStorage.setItem('tvFilters', JSON.stringify(savedFilters));
