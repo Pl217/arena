@@ -249,6 +249,54 @@
     localStorage.setItem('tvFilters', JSON.stringify(savedFilters));
   };
 
+  const isValidFilters = (value) =>
+    typeof value === 'object' &&
+    value !== null &&
+    !Array.isArray(value) &&
+    Object.values(value).every(
+      (sport) =>
+        typeof sport === 'object' &&
+        sport !== null &&
+        typeof sport.all === 'boolean' &&
+        typeof sport.leagues === 'object' &&
+        sport.leagues !== null &&
+        !Array.isArray(sport.leagues) &&
+        Object.values(sport.leagues).every((v) => typeof v === 'boolean')
+    );
+
+  const exportFilters = () => {
+    const json = JSON.stringify({ tvFilters: savedFilters }, null, 2);
+    const url = URL.createObjectURL(
+      new Blob([json], { type: 'application/json' })
+    );
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `arena-filteri-${todayStr}.json`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 0);
+  };
+
+  const importFilters = async (file) => {
+    let imported;
+    try {
+      imported = JSON.parse(await file.text())?.tvFilters;
+    } catch {
+      imported = null;
+    }
+    if (!isValidFilters(imported)) {
+      alert('Fajl ne sadrži ispravne filtere.');
+      return;
+    }
+    if (!confirm('Zameniti trenutne filtere filterima iz fajla?')) {
+      return;
+    }
+    savedFilters = migrateFilters(imported);
+    fillMissingFilters();
+    saveFilters();
+    renderFilters();
+    renderTimeline();
+  };
+
   // The initial theme is picked by the inline script in <head>.
   let isDark = document.documentElement.classList.contains('dark');
   const applyTheme = () => {
@@ -334,6 +382,12 @@
           <button id="filter-none">Ništa</button>
         </div>
         <div class="drawer-content" id="filter-list"></div>
+        <div class="drawer-footer">
+          <button id="filter-export" type="button">Izvezi</button>
+          ·
+          <button id="filter-import" type="button">Uvezi</button>
+          <input id="filter-import-file" type="file" accept=".json,application/json" hidden>
+        </div>
       </div>
       <div id="drawer-overlay" class="drawer-overlay"></div>
 
@@ -488,6 +542,23 @@
       saveFilters();
       renderFilters();
       renderTimeline();
+    });
+
+    document
+      .getElementById('filter-export')
+      .addEventListener('click', exportFilters);
+
+    const importInput = document.getElementById('filter-import-file');
+    document
+      .getElementById('filter-import')
+      .addEventListener('click', () => importInput.click());
+    importInput.addEventListener('change', async () => {
+      const file = importInput.files[0];
+      // Clear it so picking the same file again still fires "change".
+      importInput.value = '';
+      if (file) {
+        await importFilters(file);
+      }
     });
 
     renderFilters();
