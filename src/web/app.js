@@ -275,16 +275,39 @@
         Object.values(sport.leagues).every((v) => typeof v === 'boolean')
     );
 
-  const exportFilters = () => {
-    const json = JSON.stringify({ tvFilters: savedFilters }, null, 2);
-    const url = URL.createObjectURL(
-      new Blob([json], { type: 'application/json' })
-    );
+  const downloadFile = (file) => {
+    const url = URL.createObjectURL(file);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `arena-filteri-${todayStr}.json`;
+    link.download = file.name;
     link.click();
-    setTimeout(() => URL.revokeObjectURL(url), 0);
+    // Some browsers (Safari) fetch the URL after click() returns, so revoking
+    // it right away can cancel the download.
+    setTimeout(() => URL.revokeObjectURL(url), 60_000);
+  };
+
+  const isInstalledApp = () =>
+    window.matchMedia('(display-mode: standalone)').matches ||
+    navigator.standalone === true;
+
+  const exportFilters = async () => {
+    const json = JSON.stringify({ tvFilters: savedFilters }, null, 2);
+    const file = new File([json], `arena-filteri-${todayStr}.json`, {
+      type: 'application/json',
+    });
+    // An app added to the iOS home screen can't download a blob (it opens a
+    // preview with no way back), so use the share sheet there instead.
+    if (isInstalledApp() && navigator.canShare?.({ files: [file] })) {
+      try {
+        await navigator.share({ files: [file] });
+        return;
+      } catch (e) {
+        if (e.name === 'AbortError') {
+          return;
+        }
+      }
+    }
+    downloadFile(file);
   };
 
   const importFilters = async (file) => {
